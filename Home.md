@@ -1,4 +1,4 @@
-#Wild-Vinland-Wiki
+# Wild-Vinland-Wiki
 
 Willkommen zu Wild-Vinland, einem spannenden Survival-Aufbauspiel, das im Rahmen unseres SWTP-Projekts im Sommersemester 2023 entstanden ist. In diesem Spiel tauchen Sie ein in eine Welt voller Abenteuer, in der Sie als gestrandet Wikinger eine Siedlung in einer Wildwest-Wikinger-Umgebung errichten und gegen die Herausforderungen des Überlebens kämpfen. Sammeln Sie Ressourcen, errichten Sie Gebäude und bleiben Sie am Leben, bis Sie ein Schiff für Ihre Flucht errichten können. Nachfolgend finden Sie eine ausführliche Dokumentation.
 
