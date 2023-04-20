@@ -1,0 +1,43 @@
+=Scrum Dokumentation=
+In dieser Wiki-Seite finden Sie die Scrum-Dokumentation unseres GitHub-Projekts. Hier erfahren Sie, welche User-Stories und Tasks in welchem Sprint umgesetzt wurden, wie jede einzelne User-Story oder Task umgesetzt wurde und ob es technische Probleme bei der Umsetzung gab.
+
+Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
+{| class="wikitable" 
+|-
+! colspan="5" style="text-align:center; font-weight:bold; background-color:#9b9b9b; color:#333333;" | Sprint [Nr].
+|-
+| style="font-weight:bold;" | Beginn
+| colspan="4" style="text-align:center;" | [Datum]
+|-
+| style="font-weight:bold;" | Ende
+| colspan="4" style="text-align:center;" | [Datum]
+|- style="font-weight:bold; background-color:#c0c0c0;"
+| style="text-align:center;" | User-Story
+| Task
+| Bearbeitet von
+| Benötigte Zeit
+| Fazit
+|-
+| rowspan="2" | [User-Story A Titel]: [User-Story A Beschreibung]
+| [Task 1 von User-Story A]
+| [Nachname]
+| [h m]
+| [Bewertung nach Sprintende]
+|-
+| [Task 2 von User-Story A]
+| ...
+| ...
+| ...
+|-
+| [User-Story-Titel]: [User-Story-Beschreibung]
+| ...
+| ...
+| ...
+| ...
+|-
+| style="font-weight:bold;" | Sprint-Review und -Retrospektive
+| colspan="4" | [Gesamtbewertung des Sprints]
+|}
+
+==Sprint 1==
+
