@@ -11,7 +11,7 @@ Dokumentation der einzelnen Sprints und unseres Vorgehens in Scrum.
 
 
 **[Technische Dokumentation](Technische_Dokumentation)**:
-Alle technischen Details, bezüglich verwendeter Frameworks, Libraries, Assets und Architektur
+Alle technischen Details, bezüglich verwendeter Frameworks, Libraries, Assets und Architektur.
 
 
 **[Contribution Guide](Contribution_Guide)**:
