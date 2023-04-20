@@ -12,9 +12,8 @@
 | style="font-weight:normal;" | 04/2023
 |-
 | Mitarbeiter
-| style="font-weight:normal;" | Tim Schmiedel ([https://github.com/TSdel TSdel]),
-
-Jannis Magdeburg ([https://github.com/19jama94 19jama94]), <br> Richard Schäfer (//TODO), Maximilian Biebl ([https://github.com/mbbl33 mbbl33])
+| style="font-weight:normal;" | 
+Tim Schmiedel ([https://github.com/TSdel TSdel]),<br> Jannis Magdeburg ([https://github.com/19jama94 19jama94]), <br> Richard Schäfer (//TODO), <br> Maximilian Biebl ([https://github.com/mbbl33 mbbl33])
 |-
 | Programmiersprache
 | style="font-weight:normal;" | C#
