@@ -1,10 +1,17 @@
-Welcome to the wild-vinland wiki!
+#Wild-Vinland-Wiki
+
+Willkommen zu Wild-Vinland, einem spannenden Survival-Aufbauspiel, das im Rahmen unseres SWTP-Projekts im Sommersemester 2023 entstanden ist. In diesem Spiel tauchen Sie ein in eine Welt voller Abenteuer, in der Sie als gestrandet Wikinger eine Siedlung in einer Wildwest-Wikinger-Umgebung errichten und gegen die Herausforderungen des Überlebens kämpfen. Sammeln Sie Ressourcen, errichten Sie Gebäude und bleiben Sie am Leben, bis Sie ein Schiff für Ihre Flucht errichten können. Nachfolgend finden Sie eine ausführliche Dokumentation.
+
+**[Scrum Dokumentation](Scrum_Dokumentation)**
+Dokumentation der einzelnen Sprints und unseres Vorgehens in Scrum.
 
 
-[Scrum Dokumentation](Scrum_Dokumentation)
+**[Technische Dokumentation](Technische_Dokumentation)**
+Alle technischen Details, bezüglich verwendeter Frameworks, Libraries, Assets, Architektur
 
-[Technische Dokumentation](Technische_Dokumentation)
 
-[Contribution Guide](Contribution_Guide)
+**[Contribution Guide](Contribution_Guide)**
+Eine Anleitung für Entwickler, die beschreibt, wie man zum Projekt beitragen kann, welche Richtlinien und Best Practices zu befolgen sind und wie man den Beitrag einreichen kann.
 
-[Benutzerdokumentation](Benutzerdokumentation)
+**[Benutzerdokumentation](Benutzerdokumentation)**
+Informationen und Anleitung zur Benutzung des Spiels.
