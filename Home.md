@@ -8,6 +8,6 @@ Willkommen zu Wild-Vinland, einem spannenden Survival-Aufbauspiel, das im Rahmen
 
 [**Technische Dokumentation**](Technische_Dokumentation): Alle technischen Details, bezüglich verwendeter Frameworks, Libraries, Assets und Architektur.
 
-[**Contribution Guide**](Contribution Guide): Eine Anleitung für Entwickler, die beschreibt, wie man zum Projekt beitragen kann, welche Richtlinien und Best Practices zu befolgen sind und wie man den Beitrag einreichen kann.
+\[**Contribution Guide**\](Contribution_Guide): Eine Anleitung für Entwickler, die beschreibt, wie man zum Projekt beitragen kann, welche Richtlinien und Best Practices zu befolgen sind und wie man den Beitrag einreichen kann.
 
 [**Benutzerdokumentation**](Benutzerdokumentation): Informationen und Anleitung zur Benutzung des Spiels.
