@@ -3,7 +3,7 @@
 ! colspan="2" style="background-color:#c0c0c0; color:#333333;" | Wild-Vinland
 |-
 | Arbeitstitel
-| style="font-weight:normal;" | SWTP Projekt SS23 Wild Vinland
+| style="font-weight:normal;" | SWTP SS23 Wild Vinland
 |-
 | Betreuer
 | style="font-weight:normal;" | Samuel Schepp (//TODO)
