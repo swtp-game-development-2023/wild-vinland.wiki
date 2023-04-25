@@ -148,16 +148,16 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.
             </td>
             <td>
-
+                -
             </td>
             <td>
-
+                Biebl, Magdeburg
             </td>
             <td>
-
+                2h
             </td>
             <td>
-
+                Hardcoded Map steht. 
             </td>
         </tr>
         <tr>
@@ -167,16 +167,16 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 geben.<br>Um eine realitätsnahe und abwechslungsreiche Spielwelt zu haben.
             </td>
             <td>
-
+                -
             </td>
             <td>
-
+                Schmiedel
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
         </tr>
         <tr>
@@ -187,16 +187,16 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 schleichen können, um Tiere nicht zu verschrecken
             </td>
             <td>
-
+                -
             </td>
             <td>
-
+                Magdeburg, Biebl
             </td>
             <td>
-
+                2h
             </td>
             <td>
-
+                ...
             </td>
         </tr>
         <tr>
@@ -205,16 +205,16 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 lagern.
             </td>
             <td>
-
+                -
             </td>
             <td>
-
+                Schäfer
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
         </tr>
         <tr>
@@ -225,16 +225,16 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 Items und Ressourcen<br>* speichern von Gesundheitszustand und Hunger<br>
             </td>
             <td>
-
+                -
             </td>
             <td>
-
+                Schmiedel
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
         </tr>
         <tr>
@@ -242,33 +242,33 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 Ich möchte Laden. Ich möchte einen Spielstand laden können.
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
         </tr>
         <tr>
             <td>
-                Schnellladen &amp; Speichern<br>* mithilfe von Hotkeys
+                Schnellladen &amp; Speichern<br>* Mithilfe von Hotkeys
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
             <td>
-
+                ...
             </td>
         </tr>
         <tr>
@@ -276,7 +276,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 Sprint-Review und -Retrospektive
             </td>
             <td colspan="4">
-
+                ...
             </td>
         </tr>
     </tbody>
