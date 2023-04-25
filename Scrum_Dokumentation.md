@@ -100,3 +100,184 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
         </tr>
     </tbody>
 </table>
+
+# Sprint 1
+<table role="table">
+    <tbody>
+        <tr>
+            <th colspan="5">
+                Sprint 1
+            </th>
+        </tr>
+        <tr>
+            <td>
+                Beginn
+            </td>
+            <td colspan="4">
+                19.04.2023
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ende
+            </td>
+            <td colspan="4">
+                04.05.2023
+            </td>
+        </tr>
+        <tr>
+            <td>
+                User-Story
+            </td>
+            <td>
+                Task
+            </td>
+            <td>
+                Bearbeitet von
+            </td>
+            <td>
+                Benötigte Zeit
+            </td>
+            <td>
+                Fazit
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können.
+                Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen
+                Eigenschaften spielen. Es soll unterschiedliche Landschaftselemente mit passenden Eigenschaften
+                geben.<br>Um eine realitätsnahe und abwechslungsreiche Spielwelt zu haben.
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden bewegen können. Ich möchte
+                mich in der Welt bewegen können. Bewegung soll nur auf Kartenelemente möglich sein, die nicht blockiert
+                sind und nicht Wasser sind.<br><br>* ich möchte sprinten können, um schneller zu sein<br>* ich möchte
+                schleichen können, um Tiere nicht zu verschrecken
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ich möchte, dass der Charakter ein Inventar hat. Ich möchte in meinem Inventar Ressourcen und Items
+                lagern.
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können.
+                <br>* Über Menüs<br>* um nicht immer von neu beginnen zu müssen und das Spiel nicht am Stück spielen zu
+                müssen<br>* speichern der Koordinaten von Gebäuden, Map-Tiles, Tieren, Charakteren<br>* speichern von
+                Items und Ressourcen<br>* speichern von Gesundheitszustand und Hunger<br>
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Ich möchte Laden. Ich möchte einen Spielstand laden können.
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Schnellladen &amp; Speichern<br>* mithilfe von Hotkeys
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Sprint-Review und -Retrospektive
+            </td>
+            <td colspan="4">
+
+            </td>
+        </tr>
+    </tbody>
+</table>
