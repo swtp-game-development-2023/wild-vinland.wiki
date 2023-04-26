@@ -48,6 +48,7 @@ Umgibt die Insel und kann vom Spielcharakter nicht betreten werden.
 
 ### Erde
 ![image](uploads/1fa8ebd7362dae0fa38e7b3b378c86d1/image.png)
+
 Nicht in Verwendung.
 
 ## Umgebung
@@ -55,6 +56,7 @@ Nicht in Verwendung.
 ### Bäume
 ![image](uploads/27abb6720c8c8facca8cc2db8c56815e/image.png)
 ![image](uploads/632d4754f0366103fe8120c30bf01330/image.png)
+
 Zum Abbau von Holz vorgesehen.
 
 ### Stein
@@ -62,13 +64,16 @@ Zum Abbau von Holz vorgesehen.
 ![image](uploads/18262b2d68792a1a9b08d087e8346405/image.png)
 ![image](uploads/22052ddf6192bf4cae981aeefffdaeec/image.png)
 ![image](uploads/81ae43fc8a689487a5a5c0282c1b19bb/image.png)
+
 Zum Abbau von Stein vorgesehen.
 
 ### Erz
 ![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
+
 Zum Abbau von Eisenerz vorgesehen.
 
 ### Dekoration
 ![image](uploads/1ad3a13562c908b61a3d377a8cc02bd4/image.png)
 ![image](uploads/c09243b6c455e7b0b299d12b0cc91205/image.png)
+
 Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
