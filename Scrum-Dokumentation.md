@@ -199,7 +199,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 2h
             </td>
             <td>
-                Der Charakter kann in nach oben, links, rechts und unten laufen, sprinten und schleichen.
+                Der Charakter kann nach oben, links, rechts und unten laufen, sprinten und schleichen.
             </td>
         </tr>
         <tr>
