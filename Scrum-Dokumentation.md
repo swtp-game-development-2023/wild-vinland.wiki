@@ -154,13 +154,13 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 -
             </td>
             <td>
-                Biebl, Magdeburg
+                Biebl
             </td>
             <td>
-                2h
+                3.5h
             </td>
             <td>
-                Hardcoded Map steht. 
+                Grundgerüst steht, eine Karte aus Land und Wasser lässt sich ohne Anbindung an Unity generieren.
             </td>
         </tr>
         <tr>
@@ -173,13 +173,13 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 -
             </td>
             <td>
-                Schmiedel
+                Magdeburg, Biebl
             </td>
             <td>
-                ...
+                2h
             </td>
             <td>
-                ...
+                Hardcoded Map steht
             </td>
         </tr>
         <tr>
@@ -211,13 +211,13 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 -
             </td>
             <td>
-                Schäfer
+                Biebl
             </td>
             <td>
-                ...
+                0.5h
             </td>
             <td>
-                ...
+                Inventar existiert und kann über die Konsole ausgegeben werden. 
             </td>
         </tr>
         <tr>
@@ -225,7 +225,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können.
                 <br>* Über Menüs<br>* um nicht immer von neu beginnen zu müssen und das Spiel nicht am Stück spielen zu
                 müssen<br>* speichern der Koordinaten von Gebäuden, Map-Tiles, Tieren, Charakteren<br>* speichern von
-                Items und Ressourcen<br>* speichern von Gesundheitszustand und Hunger<br>
+                Items und Ressourcen<br>* speichern von Gesundheitszustand und Hunger.<br>
             </td>
             <td>
                 -
@@ -248,7 +248,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 ...
             </td>
             <td>
-                ...
+                Schmiedel
             </td>
             <td>
                 ...
