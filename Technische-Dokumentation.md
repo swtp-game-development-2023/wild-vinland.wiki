@@ -11,6 +11,6 @@ Geplante Verwendung:
 
 # Tilemap Backend
 - Tilemap Loader aufgebaut auf Tutorials und Code von:
-- Vinark117 [text](https://github.com/Vinark117/Tutorials/tree/main/LevelEditor/Assets)
-- Tarodev [text](https://www.youtube.com/watch?v=TeEWLC-QKjw)
-- Unity Doc [text](https://docs.unity3d.com/Packages/com.unity.2d.tilemap@1.0/api/UnityEditor.Tilemaps.CreateTileFromPaletteAttribute.html)
+- Vinark117 [https://github.com/Vinark117/Tutorials/tree/main/LevelEditor/Assets](https://github.com/Vinark117/Tutorials/tree/main/LevelEditor/Assets)
+- Tarodev [https://www.youtube.com/watch?v=TeEWLC-QKjw](https://www.youtube.com/watch?v=TeEWLC-QKjw)
+- Unity Doc [https://docs.unity3d.com/Packages/com.unity.2d.tilemap@1.0/api/UnityEditor.Tilemaps.CreateTileFromPaletteAttribute.html](https://docs.unity3d.com/Packages/com.unity.2d.tilemap@1.0/api/UnityEditor.Tilemaps.CreateTileFromPaletteAttribute.html)
