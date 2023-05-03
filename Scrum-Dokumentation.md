@@ -8,7 +8,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
 
 <table>
 <tr>
-<th colspan="5">Sprint \\\[Nr\\\].</th>
+<th colspan="5">Sprint \\\[Nr.\\\]</th>
 </tr>
 <tr>
 <td>Beginn</td>
@@ -143,7 +143,7 @@ Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inven
 
 @tsdl49
 </td>
-<td>\\\~</td>
+<td>-</td>
 <td>Noch ein Bug, was die Layer der Tiles betrifft.</td>
 </tr>
 <tr>
@@ -154,7 +154,7 @@ Schnellladen & Speichern<br>\* Mithilfe von Hotkeys
 <td>-</td>
 <td>
 
-[@tsdl49](#)
+@tsdl49 [l49](#)
 </td>
 <td>-</td>
 <td>
@@ -165,6 +165,74 @@ Fehlt noch komplett, fehlende Input Kenntnisse bei @jmgd52 .
 <tr>
 <td>Sprint-Review und -Retrospektive</td>
 <td colspan="4">Der erste Sprint lief noch etwas chaotisch und die Zuständigkeiten waren ohne Task noch etwas unklar. Wir haben viel Angefangenes, aber noch nichts Vollständiges.</td>
+</tr>
+</table>
+
+# Sprint 2
+
+<table>
+<tr>
+<th colspan="5">Sprint 2</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">03.05.2023</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">17.05.2023</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td rowspan="2">
+
+Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen Eigenschaften spielen. Es soll unterschiedliche Landschaftselemente mit passenden Eigenschaften geben.<br>Um eine realitätsnahe und abwechslungsreiche Spielwelt zu haben.
+</td>
+<td>Anpassung der Geschwindigkeit des Players auf versch. Tiles</td>
+<td>-</td>
+<td>h m</td>
+<td>Bewertung nach Sprintende</td>
+</tr>
+<tr>
+<td>Collider für Objekte</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td rowspan="4">Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können. Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.</td>
+<td>Landtiles Typ zuordnen in Abhänigkeit Nachbar-Tiles</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Tiles Regel für erlaubte Nachbarn zuweisen</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Mappositionen konkreter Tile-Type zuweisen</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Map-Generierung mit Anbindung an Unity</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Sprint-Review und -Retrospektive</td>
+<td colspan="4">Gesamtbewertung des Sprints</td>
 </tr>
 </table>
 
