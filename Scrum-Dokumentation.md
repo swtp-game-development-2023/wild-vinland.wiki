@@ -8,7 +8,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
 
 <table>
 <tr>
-<th colspan="5">Sprint \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\[Nr.\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\]</th>
+<th colspan="5">Sprint \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\[Nr.\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\]</th>
 </tr>
 <tr>
 <td>Beginn</td>
@@ -164,7 +164,10 @@ Fehlt noch komplett, fehlende Input Kenntnisse bei @jmgd52 .
 </tr>
 <tr>
 <td>Sprint-Review und -Retrospektive</td>
-<td colspan="4">Der erste Sprint lief noch etwas chaotisch und die Zuständigkeiten waren ohne Task noch etwas unklar. Wir haben viel Angefangenes, aber noch nichts Vollständiges.</td>
+<td colspan="4">
+
+Der erste Sprint lief noch etwas chaotisch und die Zuständigkeiten waren ohne Task noch etwas unklar[ (Symbolvideo)](https://www.youtube.com/watch?v=VgolfyRO-RI). Wir haben viel Angefangenes, aber noch nichts Vollständiges. 
+</td>
 </tr>
 </table>
 
