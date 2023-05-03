@@ -193,13 +193,13 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 -
             </td>
             <td>
-                Magdeburg, Biebl
+                Schäfer
             </td>
             <td>
-                2h
+                3h
             </td>
             <td>
-                Der Charakter kann nach oben, links, rechts und unten laufen, sprinten und schleichen.
+                Der Charakter sich in alle 4 Himmelsrichtungen bewegen. Animation sind vollständig und sehen flüssig aus. Kollision sind noch nicht ganz implementiert.
             </td>
         </tr>
         <tr>
