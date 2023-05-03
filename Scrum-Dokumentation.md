@@ -3,284 +3,168 @@ In dieser Wiki-Seite finden Sie die [Scrum](https://www.scrum.org/)-Dokumentatio
 [[_TOC_]]
 
 # Template
+
 Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
 
-<table role="table">
-    <tbody>
-        <tr>
-            <th colspan="5">
-                Sprint [Nr].
-            </th>
-        </tr>
-        <tr>
-            <td>
-                Beginn
-            </td>
-            <td colspan="4">
-                dd.mm.jjjj
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ende
-            </td>
-            <td colspan="4">
-                dd.mm.jjjj
-            </td>
-        </tr>
-        <tr>
-            <td>
-                User-Story
-            </td>
-            <td>
-                Task
-            </td>
-            <td>
-                Bearbeitet von
-            </td>
-            <td>
-                Benötigte Zeit
-            </td>
-            <td>
-                Fazit
-            </td>
-        </tr>
-        <tr>
-            <td rowspan="2">
-                User-Story A Titel: User-Story A Beschreibung
-            </td>
-            <td>
-                Task 1 von User-Story A
-            </td>
-            <td>
-                Nachname
-            </td>
-            <td>
-                h m
-            </td>
-            <td>
-                Bewertung nach Sprintende
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Task 2 von User-Story A
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-        </tr>
-        <tr>
-            <td>
-                User-Story B Titel: User-Story B Beschreibung
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Sprint-Review und -Retrospektive
-            </td>
-            <td colspan="4">
-                Gesamtbewertung des Sprints
-            </td>
-        </tr>
-    </tbody>
+<table>
+<tr>
+<th colspan="5">Sprint \\\[Nr\\\].</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">dd.mm.jjjj</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">dd.mm.jjjj</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td rowspan="2">User-Story A Titel: User-Story A Beschreibung</td>
+<td>Task 1 von User-Story A</td>
+<td>Nachname</td>
+<td>h m</td>
+<td>Bewertung nach Sprintende</td>
+</tr>
+<tr>
+<td>Task 2 von User-Story A</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>User-Story B Titel: User-Story B Beschreibung</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Sprint-Review und -Retrospektive</td>
+<td colspan="4">Gesamtbewertung des Sprints</td>
+</tr>
 </table>
 
 # Sprint 1
-<table role="table">
-    <tbody>
-        <tr>
-            <th colspan="5">
-                Sprint 1
-            </th>
-        </tr>
-        <tr>
-            <td>
-                Beginn
-            </td>
-            <td colspan="4">
-                19.04.2023
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ende
-            </td>
-            <td colspan="4">
-                04.05.2023
-            </td>
-        </tr>
-        <tr>
-            <td>
-                User-Story
-            </td>
-            <td>
-                Task
-            </td>
-            <td>
-                Bearbeitet von
-            </td>
-            <td>
-                Benötigte Zeit
-            </td>
-            <td>
-                Fazit
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können.
-                Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.
-            </td>
-            <td>
-                -
-            </td>
-            <td>
-                Biebl
-            </td>
-            <td>
-                3.5h
-            </td>
-            <td>
-                Grundgerüst steht, eine Karte aus Land und Wasser lässt sich ohne Anbindung an Unity generieren.
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen
-                Eigenschaften spielen. Es soll unterschiedliche Landschaftselemente mit passenden Eigenschaften
-                geben.<br>Um eine realitätsnahe und abwechslungsreiche Spielwelt zu haben.
-            </td>
-            <td>
-                -
-            </td>
-            <td>
-                Magdeburg, Biebl
-            </td>
-            <td>
-                2h
-            </td>
-            <td>
-                Hardcoded Map steht
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden bewegen können. Ich möchte
-                mich in der Welt bewegen können. Bewegung soll nur auf Kartenelemente möglich sein, die nicht blockiert
-                sind und nicht Wasser sind.<br><br>* ich möchte sprinten können, um schneller zu sein<br>* ich möchte
-                schleichen können, um Tiere nicht zu verschrecken
-            </td>
-            <td>
-                -
-            </td>
-            <td>
-                Schäfer
-            </td>
-            <td>
-                3h
-            </td>
-            <td>
-                Der Charakter kann sich in alle 4 Himmelsrichtungen bewegen. Animation sind vollständig und sehen flüssig aus. Kollision sind noch nicht ganz implementiert, sodass er noch auf jeden Untergrund laufen kann.
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ich möchte, dass der Charakter ein Inventar hat. Ich möchte in meinem Inventar Ressourcen und Items
-                lagern.
-            </td>
-            <td>
-                -
-            </td>
-            <td>
-                Biebl
-            </td>
-            <td>
-                0.5h
-            </td>
-            <td>
-                Inventar existiert und kann über die Konsole ausgegeben werden. 
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können.
-                <br>* Über Menüs<br>* um nicht immer von neu beginnen zu müssen und das Spiel nicht am Stück spielen zu
-                müssen<br>* speichern der Koordinaten von Gebäuden, Map-Tiles, Tieren, Charakteren<br>* speichern von
-                Items und Ressourcen<br>* speichern von Gesundheitszustand und Hunger.<br>
-            </td>
-            <td>
-                -
-            </td>
-            <td>
-                Schmiedel
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Ich möchte Laden. Ich möchte einen Spielstand laden können.
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                Schmiedel
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Schnellladen &amp; Speichern<br>* Mithilfe von Hotkeys
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-            <td>
-                ...
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Sprint-Review und -Retrospektive
-            </td>
-            <td colspan="4">
-                ...
-            </td>
-        </tr>
-    </tbody>
+
+<table>
+<tr>
+<th colspan="5">Sprint 1</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">19.04.2023</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">04.05.2023</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td>Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können. Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.</td>
+<td>-</td>
+<td>
+
+[@mbbl33](#)
+</td>
+<td>-</td>
+<td>Grundgerüst steht, eine Karte aus Land und Wasser lässt sich ohne Anbindung an Unity generieren.</td>
+</tr>
+<tr>
+<td>
+
+Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen Eigenschaften spielen. Es soll unterschiedliche Landschaftselemente mit passenden Eigenschaften geben.<br>Um eine realitätsnahe und abwechslungsreiche Spielwelt zu haben.
+</td>
+<td>-</td>
+<td>
+
+@jmgd52, [@mbbl33](#)
+</td>
+<td>-</td>
+<td>Hardcoded Map steht. Aktuell fehlen die Colider, um zu bestimmen, wo sich der Spieler bewegen darf.</td>
+</tr>
+<tr>
+<td>
+
+Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden bewegen können. Ich möchte mich in der Welt bewegen können. Bewegung soll nur auf Kartenelemente möglich sein, die nicht blockiert sind und nicht Wasser sind.<br><br>\* ich möchte sprinten können, um schneller zu sein<br>\* ich möchte schleichen können, um Tiere nicht zu verschrecken
+</td>
+<td>-</td>
+<td>
+
+[@jmgd52](#), [@mbbl33](#),<br>@rsfr10
+</td>
+<td>-</td>
+<td>
+
+Der Charakter kann sich in alle 4 Himmelsrichtungen bewegen. Animation ist vollständig und sehen flüssig aus. Kollision ist noch nicht ganz implementiert, sodass er noch auf jeden Untergrund laufen kann.
+
+Es fehlt eine Testszene.
+</td>
+</tr>
+<tr>
+<td>Ich möchte, dass der Charakter ein Inventar hat. Ich möchte in meinem Inventar Ressourcen und Items lagern.</td>
+<td>-</td>
+<td>
+
+@mbbl33
+</td>
+<td>-</td>
+<td>Inventar existiert und kann über die Konsole ausgegeben werden.</td>
+</tr>
+<tr>
+<td>
+
+Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können. <br>\* Über Menüs<br>\* um nicht immer von neu beginnen zu müssen und das Spiel nicht am Stück spielen zu müssen<br>\* speichern der Koordinaten von Gebäuden, Map-Tiles, Tieren, Charakteren<br>\* Speichern von Items und Ressourcen<br>\* Speichern von Gesundheitszustand und Hunger.
+</td>
+<td>-</td>
+<td>
+
+[@tsdl49](#)
+</td>
+<td>-</td>
+<td>Die Welt lässt sich Speicher. Es fehlt noch Inventar und Spieler.</td>
+</tr>
+<tr>
+<td>Ich möchte Laden. Ich möchte einen Spielstand laden können.</td>
+<td>-</td>
+<td>
+
+@tsdl49
+</td>
+<td>\\\~</td>
+<td>Noch ein Bug, was die Layer der Tiles betrifft.</td>
+</tr>
+<tr>
+<td>
+
+Schnellladen & Speichern<br>\* Mithilfe von Hotkeys
+</td>
+<td>-</td>
+<td>
+
+[@tsdl49](#)
+</td>
+<td>-</td>
+<td>
+
+Fehlt noch komplett, fehlende Input Kenntnisse bei @jmgd52 .
+</td>
+</tr>
+<tr>
+<td>Sprint-Review und -Retrospektive</td>
+<td colspan="4">Der erste Sprint lief noch etwas chaotisch und die Zuständigkeiten waren ohne Task noch etwas unklar. Wir haben viel Angefangenes, aber noch nichts Vollständiges.</td>
+</tr>
 </table>
+
