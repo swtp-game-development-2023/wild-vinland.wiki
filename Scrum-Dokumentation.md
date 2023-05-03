@@ -199,7 +199,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
                 3h
             </td>
             <td>
-                Der Charakter sich in alle 4 Himmelsrichtungen bewegen. Animation sind vollständig und sehen flüssig aus. Kollision sind noch nicht ganz implementiert.
+                Der Charakter kann sich in alle 4 Himmelsrichtungen bewegen. Animation sind vollständig und sehen flüssig aus. Kollision sind noch nicht ganz implementiert, sodass er noch auf jeden Untergrund laufen kann.
             </td>
         </tr>
         <tr>
