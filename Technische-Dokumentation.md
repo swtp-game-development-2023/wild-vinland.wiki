@@ -8,3 +8,9 @@ Geplante Verwendung:
 - Wikingerschiff: https://helianthus-games.itch.io/pixel-art-viking-ship-16-directions
 - Tierpack: https://electriclemon.itch.io/animal-wildlife-free-pack-retro-rpg-series 
 [^1]: Vorlage wurde von uns in einem Bildbearbeitungsprogramm angepasst.
+
+# Tilemap Backend
+- Tilemap Loader aufgebaut auf Tutorials und Code von:
+- Vinark117 [text](https://github.com/Vinark117/Tutorials/tree/main/LevelEditor/Assets)
+- Tarodev [text](https://www.youtube.com/watch?v=TeEWLC-QKjw)
+- Unity Doc [text](https://docs.unity3d.com/Packages/com.unity.2d.tilemap@1.0/api/UnityEditor.Tilemaps.CreateTileFromPaletteAttribute.html)
