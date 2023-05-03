@@ -8,7 +8,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
 
 <table>
 <tr>
-<th colspan="5">Sprint \\\[Nr.\\\]</th>
+<th colspan="5">Sprint \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\[Nr.\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\]</th>
 </tr>
 <tr>
 <td>Beginn</td>
@@ -154,7 +154,7 @@ Schnellladen & Speichern<br>\* Mithilfe von Hotkeys
 <td>-</td>
 <td>
 
-@tsdl49 [l49](#)
+@tsdl49
 </td>
 <td>-</td>
 <td>
@@ -226,6 +226,61 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 </tr>
 <tr>
 <td>Map-Generierung mit Anbindung an Unity</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td rowspan="4">
+
+Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden bewegen können. Ich möchte mich in der Welt bewegen können. Bewegung soll nur auf Kartenelemente möglich sein, die nicht blockiert sind und nicht Wasser sind.<br><br>\\\* ich möchte sprinten können, um schneller zu sein<br>\\\* ich möchte schleichen können, um Tiere nicht zu verschrecken
+</td>
+<td>Alle Bewegungsvarianten implementieren</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Collider (Spieler kollision)</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Hitboxen</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Kamera soll Spieler folgen</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>
+
+Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können. <br>\* Über Menüs<br>\* um nicht immer von neu beginnen zu müssen und das Spiel nicht am Stück spielen zu müssen<br>\* speichern der Koordinaten von Gebäuden, Map-Tiles, Tieren, Charakteren<br>\* Speichern von Items und Ressourcen<br>\* Speichern von Gesundheitszustand und Hunger.
+</td>
+<td>Inventar speichern</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>Ich möchte Laden. Ich möchte einen Spielstand laden können.</td>
+<td>Bug: Falsche Tilemapeinordnung</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<td>
+
+Schnellladen & Speichern<br>\* Mithilfe von Hotkeys
+</td>
+<td>Neues Inputsystem Tastatureingabe Speichern & laden</td>
 <td>...</td>
 <td>...</td>
 <td>...</td>
