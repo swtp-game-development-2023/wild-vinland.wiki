@@ -1,13 +1,17 @@
 Herzlich willkommen auf der Wiki-Seite für den Contribution Guide unseres Projekts. Hier finden Sie eine Anleitung für Entwickler, die beschreibt, wie Sie die App nach dem Klonen des Repositorys starten können, welche Informationen ein Pull-Request enthalten muss, welche Branches es gibt, ob es ein Versions- und Releasemanagement gibt und ob es Code-Analyse-Tools oder eine CI-Pipeline gibt. Folgen Sie diesen Anweisungen, um sicherzustellen, dass Ihr Beitrag zum Projekt reibungslos verläuft. Darüber hinaus eine Beschreibung des Git-Workflows und des verwendeten Code-Styles.
 
-
 [[_TOC_]]
+
+# Get Started
+**Clonen des Repos:**
+`git clone git@git.thm.de:rsfr10/wild-vinland.git`
+
+**Git LFS initiieren für Assets:**
+`git lsf init`
 
 # Code-Style
 
 Es wird sich an die von Microsoft herausgegebene [Coding Conventions für C#](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions) gehalten.
-
-//TODO: kurze Anleitung wie man es in der IDE (Rider/VSC/VS) einstellt.
 
 # Git-Workflow
 
