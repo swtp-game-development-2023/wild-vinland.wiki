@@ -8,7 +8,7 @@ Zur besseren Übersicht verwenden wir eine Tabelle, die wie folgt aufgebaut ist:
 
 <table>
 <tr>
-<th colspan="5">Sprint \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\[Nr.\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\]</th>
+<th colspan="5">Sprint Nr.</th>
 </tr>
 <tr>
 <td>Beginn</td>
@@ -166,7 +166,7 @@ Fehlt noch komplett, fehlende Input Kenntnisse bei @jmgd52 .
 <td>Sprint-Review und -Retrospektive</td>
 <td colspan="4">
 
-Der erste Sprint lief noch etwas chaotisch und die Zuständigkeiten waren ohne Task noch etwas unklar[ (Symbolvideo)](https://www.youtube.com/watch?v=VgolfyRO-RI). Wir haben viel Angefangenes, aber noch nichts Vollständiges. 
+Der erste Sprint lief noch etwas chaotisch und die Zuständigkeiten waren ohne Task noch etwas unklar[ (Symbolvideo)](https://www.youtube.com/watch?v=VgolfyRO-RI). Wir haben viel Angefangenes, aber noch nichts Vollständiges.
 </td>
 </tr>
 </table>
@@ -199,8 +199,8 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 </td>
 <td>Anpassung der Geschwindigkeit des Players auf versch. Tiles</td>
 <td>-</td>
-<td>h m</td>
-<td>Bewertung nach Sprintende</td>
+<td>-</td>
+<td>-</td>
 </tr>
 <tr>
 <td>Collider für Objekte</td>
@@ -211,15 +211,21 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 <tr>
 <td rowspan="4">Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können. Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.</td>
 <td>Landtiles Typ zuordnen in Abhänigkeit Nachbar-Tiles</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@mbbl33
+</td>
+<td>0h 30m</td>
+<td>Nach die Tile-Regeln standen, ging es recht schnell. Einfacher gehalten als geplant.</td>
 </tr>
 <tr>
 <td>Tiles Regel für erlaubte Nachbarn zuweisen</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@mbbl33
+</td>
+<td>10h 30m+</td>
+<td>Lange Suche nach passendem Pattern. Überschneidet sich stark mit anderen Task für das Mapping.</td>
 </tr>
 <tr>
 <td>Mappositionen konkreter Tile-Type zuweisen</td>
