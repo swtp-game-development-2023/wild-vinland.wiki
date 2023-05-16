@@ -6,7 +6,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 ## Spielersteuerung
 
-![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png){width="50"} Der Spielcharakter wippt im Idle förhlich auf und ab.
+![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png){width="50"} Der Spielcharakter wippt im Idle fröhlich auf und ab.
 
 | Taste | Titel | Beschreibung | Bild |
 |-------|-------|--------------|------|
@@ -17,6 +17,13 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 | \[⇧\] | Sprinten | Spieler bewegt sich schneller in angegebene Richtung. | ![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"} |
 | \[Strg\] | Schleichen | Spieler bewegt sich langsam in geduckter Form. | ![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"} |
 | \[I\] | Inventar | Öffnet das Inventar des Spielers |  |
+
+## Sonstige Steuerung
+
+| Taste | Beschreibung |
+|-------|--------------|
+| K | Schnellspeichern |
+| L | Schnellladen |
 
 # Welt
 
