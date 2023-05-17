@@ -17,7 +17,9 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 | \[⇧\] | Sprinten | Spieler bewegt sich schneller in angegebene Richtung. | ![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"} |
 | \[Strg\] | Schleichen | Spieler bewegt sich langsam in geduckter Form. | ![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"} |
 | \[I\] | Inventar | Öffnet das Inventar des Spielers |  |
-| \[Links Klick\] | Hauen | Spieler schlägt nach vorne | //TODO |
+| \[Links Klick\] | Hauen | Spieler schlägt nach vorne |  |
+| \[K\] | Schnell-Speichern | Speichert die Spielwelt |  |
+| \[L\] | Schnell-Laden | lädt die Spielwelt aus einer zuvor gespeicherten Speicherdatei und überschreibt die aktuelle Spielwelt |  |
 
 ## Sonstige Steuerung
 
