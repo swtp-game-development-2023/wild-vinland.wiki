@@ -18,15 +18,13 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 | \[Strg\] | Schleichen | Spieler bewegt sich langsam in geduckter Form. | ![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"} |
 | \[I\] | Inventar | Öffnet das Inventar des Spielers |  |
 | \[Links Klick\] | Hauen | Spieler schlägt nach vorne |  |
-| \[K\] | Schnell-Speichern | Speichert die Spielwelt |  |
-| \[L\] | Schnell-Laden | lädt die Spielwelt aus einer zuvor gespeicherten Speicherdatei und überschreibt die aktuelle Spielwelt |  |
 
 ## Sonstige Steuerung
 
-| Taste | Beschreibung |
-|-------|--------------|
-| K | Schnellspeichern |
-| L | Schnellladen |
+| Taste | Beschreibung ||
+|-------|--------------|--------------|
+| K | Schnellspeichern | Speichert die Spielwelt |
+| L | Schnellladen | lädt die Spielwelt aus einer zuvor gespeicherten Speicherdatei und überschreibt die aktuelle Spielwelt |
 
 # Welt
 
