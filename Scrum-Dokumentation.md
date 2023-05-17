@@ -204,9 +204,12 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 </tr>
 <tr>
 <td>Collider für Objekte</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@jmgd52 
+</td>
+<td>3h</td>
+<td>Collider sind vorhanden. Aktuell etwas grob.</td>
 </tr>
 <tr>
 <td rowspan="4">Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können. Prozedurale Map Generierung, um einen höheren Wiederspielwert zu haben.</td>
@@ -225,19 +228,19 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 @mbbl33
 </td>
 <td>10h 30m+</td>
-<td>Lange Suche nach passendem Pattern. Überschneidet sich stark mit anderen Task für das Mapping.</td>
+<td>Lange Suche nach passendem Pattern. Überschneidet sich stark mit anderem Task für das Mapping.</td>
 </tr>
 <tr>
 <td>Mappositionen konkreter Tile-Type zuweisen</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>-</td>
+<td>-</td>
+<td>Nicht angefangen</td>
 </tr>
 <tr>
 <td>Map-Generierung mit Anbindung an Unity</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>-</td>
+<td>-</td>
+<td>Nicht angefangen</td>
 </tr>
 <tr>
 <td rowspan="4">
@@ -245,27 +248,39 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden bewegen können. Ich möchte mich in der Welt bewegen können. Bewegung soll nur auf Kartenelemente möglich sein, die nicht blockiert sind und nicht Wasser sind.<br><br>\\\* ich möchte sprinten können, um schneller zu sein<br>\\\* ich möchte schleichen können, um Tiere nicht zu verschrecken
 </td>
 <td>Alle Bewegungsvarianten implementieren</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@rsfr10 
+</td>
+<td>1h</td>
+<td>Alle Bewegungsformen mit Animation sind vorhanden.</td>
 </tr>
 <tr>
 <td>Collider (Spieler kollision)</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@rsfr10 
+</td>
+<td>5h</td>
+<td>Vorhanden.</td>
 </tr>
 <tr>
 <td>Hitboxen</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@rsfr10 
+</td>
+<td>1h</td>
+<td>Vorhanden</td>
 </tr>
 <tr>
 <td>Kamera soll Spieler folgen</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@jmgd52 
+</td>
+<td>1h</td>
+<td>Kamera folgt dem Spieler</td>
 </tr>
 <tr>
 <td>
@@ -273,16 +288,21 @@ Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden beweg
 Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können. <br>\* Über Menüs<br>\* um nicht immer von neu beginnen zu müssen und das Spiel nicht am Stück spielen zu müssen<br>\* speichern der Koordinaten von Gebäuden, Map-Tiles, Tieren, Charakteren<br>\* Speichern von Items und Ressourcen<br>\* Speichern von Gesundheitszustand und Hunger.
 </td>
 <td>Inventar speichern</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>-</td>
+<td>Nicht angefangen</td>
+<td>
+
+</td>
 </tr>
 <tr>
 <td>Ich möchte Laden. Ich möchte einen Spielstand laden können.</td>
 <td>Bug: Falsche Tilemapeinordnung</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@tsdl49 
+</td>
+<td>2h</td>
+<td>gelöst</td>
 </tr>
 <tr>
 <td>
@@ -290,13 +310,19 @@ Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inven
 Schnellladen & Speichern<br>\* Mithilfe von Hotkeys
 </td>
 <td>Neues Inputsystem Tastatureingabe Speichern & laden</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
+<td>
+
+@tsdl49 
+</td>
+<td>1h</td>
+<td>
+
+Funktioniert mit den Tasten k und l.<br>Aktuell nur die Map
+</td>
 </tr>
 <tr>
 <td>Sprint-Review und -Retrospektive</td>
-<td colspan="4">Gesamtbewertung des Sprints</td>
+<td colspan="4">Besser als der erste Sprint. Zeitlich besser als die geschätzten Werte. Mapgenerierung läuft noch etwas schleppend.</td>
 </tr>
 </table>
 
