@@ -200,7 +200,7 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 <td>Anpassung der Geschwindigkeit des Players auf versch. Tiles</td>
 <td>-</td>
 <td>-</td>
-<td>-</td>
+<td>Gelöscht, da für unnötig befunden.</td>
 </tr>
 <tr>
 <td>Collider für Objekte</td>
