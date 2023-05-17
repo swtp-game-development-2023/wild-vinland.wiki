@@ -21,7 +21,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 ## Sonstige Steuerung
 
-| Taste | Beschreibung ||
+| Taste | Titel | Beschreibung |
 |-------|--------------|--------------|
 | K | Schnellspeichern | Speichert die Spielwelt |
 | L | Schnellladen | lädt die Spielwelt aus einer zuvor gespeicherten Speicherdatei und überschreibt die aktuelle Spielwelt |
