@@ -206,7 +206,7 @@ Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elemen
 <td>Collider für Objekte</td>
 <td>
 
-@jmgd52 
+@jmgd52
 </td>
 <td>3h</td>
 <td>Collider sind vorhanden. Aktuell etwas grob.</td>
@@ -250,7 +250,7 @@ Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden beweg
 <td>Alle Bewegungsvarianten implementieren</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>1h</td>
 <td>Alle Bewegungsformen mit Animation sind vorhanden.</td>
@@ -259,7 +259,7 @@ Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden beweg
 <td>Collider (Spieler kollision)</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>5h</td>
 <td>Vorhanden.</td>
@@ -268,7 +268,7 @@ Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden beweg
 <td>Hitboxen</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>1h</td>
 <td>Vorhanden</td>
@@ -277,7 +277,7 @@ Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden beweg
 <td>Kamera soll Spieler folgen</td>
 <td>
 
-@jmgd52 
+@jmgd52
 </td>
 <td>1h</td>
 <td>Kamera folgt dem Spieler</td>
@@ -289,17 +289,15 @@ Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inven
 </td>
 <td>Inventar speichern</td>
 <td>-</td>
+<td>-</td>
 <td>Nicht angefangen</td>
-<td>
-
-</td>
 </tr>
 <tr>
 <td>Ich möchte Laden. Ich möchte einen Spielstand laden können.</td>
 <td>Bug: Falsche Tilemapeinordnung</td>
 <td>
 
-@tsdl49 
+@tsdl49
 </td>
 <td>2h</td>
 <td>gelöst</td>
@@ -312,7 +310,7 @@ Schnellladen & Speichern<br>\* Mithilfe von Hotkeys
 <td>Neues Inputsystem Tastatureingabe Speichern & laden</td>
 <td>
 
-@tsdl49 
+@tsdl49
 </td>
 <td>1h</td>
 <td>
