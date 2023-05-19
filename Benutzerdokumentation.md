@@ -22,7 +22,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 ## Sonstige Steuerung
 
 | Taste | Titel | Beschreibung |
-|-------|--------------|--------------|
+|-------|-------|--------------|
 | K | Schnellspeichern | Speichert die Spielwelt |
 | L | Schnellladen | lädt die Spielwelt aus einer zuvor gespeicherten Speicherdatei und überschreibt die aktuelle Spielwelt |
 
@@ -76,7 +76,7 @@ Zum Abbau von Stein vorgesehen.
 
 ### Erz
 
-![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
+# ![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
 
 Zum Abbau von Eisenerz vorgesehen.
 
@@ -85,3 +85,15 @@ Zum Abbau von Eisenerz vorgesehen.
 ![image](uploads/1ad3a13562c908b61a3d377a8cc02bd4/image.png) ![image](uploads/c09243b6c455e7b0b299d12b0cc91205/image.png)
 
 Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
+
+# Collactable
+
+## Ressourcen
+
+### Holz
+
+### Stein
+
+### Eisenerz
+
+## Items
