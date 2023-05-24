@@ -16,9 +16,7 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 - Tarodev https://www.youtube.com/watch?v=TeEWLC-QKjw
 - Unity Doc https://docs.unity3d.com/Packages/com.unity.2d.tilemap@1.0/api/UnityEditor.Tilemaps.CreateTileFromPaletteAttribute.html
 
-# \\
-
-Map-Generator
+# Map-Generator
 
 Der Map-Generator generiert von der Mitte der Karte aus eine Insel.
 
