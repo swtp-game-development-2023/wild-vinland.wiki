@@ -6,7 +6,7 @@ Herzlich willkommen auf der Wiki-Seite für den Contribution Guide unseres Proje
 
 **Clonen des Repos:** `git clone git@git.thm.de:rsfr10/wild-vinland.git`
 
-**Git LFS initiieren für Assets:** `git lsf init`
+**Git LFS initiieren für Assets:** `git lfs init`
 
 # Code-Style
 
