@@ -32,7 +32,7 @@ Die Insel hat einen Berg, ist von Strand umgeben. Zwischen Berg und Strand ist G
 | Permitted Devation From Mid | Die Abweichung des Startpunktes von der Mitte, von wo aus die Insel generiert wird. | 0%-100% |
 | Percentage of Mountain | Wie viel Prozent der Landmasse Berg ist. | 0%-100% |
 | Percentage of Land | Wie viel Prozent der Karte Land ist. | 0%-100% |
-| Smoothness of Coast | Wie glatt die Küste der Insel ist. Bei kleinen Werten ist die Insel ist die Küste rau und natürlich. Bei größeren Werten ist die Küste glatt und die Insel quadratisch. | 0.01%-100% |
+| Smoothness of Coast | Wie glatt die Küste der Insel ist. Bei kleinen Werten ist die  Küste rau und natürlich. Bei größeren Werten ist die Küste glatt und die Insel quadratisch. | 0.01%-100% |
 | Percent of Wood | Wie viel Prozent der Grasfläche mit Bäumen bedeckt ist. | 0%-100% |
 | Percent of Stone | Wie viel Prozent der Bergfläche mit Stein bedeckt ist | 0%-100% |
 | Percent of Ore | Wie viel Prozent der Bergfläche mit Eisen bedeckt ist | 0%-100% |
