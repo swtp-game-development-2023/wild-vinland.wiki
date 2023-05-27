@@ -19,7 +19,7 @@ Wir empfehlen die Nutzung von [GitHub Desktop](https://desktop.github.com/).
 Die Branches unseres Projektes werden wie folgt verwaltet:
 
 * Master-Branch: Dieser Branch enthält unseren aktuellen funktionierende Stand.
-* Für jede User-Story sowie jeden Bug existiert ein eigenes Issue mit Branch erstellt. Nach dem Abschluss eines Task / eines Bugfixes wird ein Merge-Request an den Master-Branch gestellt, sodass nochmal jemand anderes aus der Gruppe darüber schauen kann. Es wird versucht, dass jeweils nur eine Person an einem Branch arbeitet. Diese soll dann vor der Request Ende ein Rebase auf Main-Branch ausführen, um unnötigen Merge-Overhead zu beseitigen.
+* Für jede User-Story/Task sowie jeden Bug wird ein eigener Branch erstellt. Nach dem Abschluss eines Task / eines Bugfixes wird ein Merge-Request an den Master-Branch gestellt, sodass jemand anderes aus der Gruppe darüber schauen muss. Es wird versucht, dass jeweils nur eine Person an einem Branch arbeitet.
 
 **kurze Git-Branch-Befehlsübersicht**
 
