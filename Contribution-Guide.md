@@ -18,8 +18,8 @@ Wir empfehlen die Nutzung von [GitHub Desktop](https://desktop.github.com/).
 
 Die Branches unseres Projektes werden wie folgt verwaltet:
 
-* Master-Branch: Dieser Branch enthält unseren aktuellen funktionierenden Stand.
-* Für jede User-Story/Task sowie jeden Bug wird ein eigener Branch erstellt. Nach dem Abschluss eines Task / eines Bugfixes wird ein Merge-Request an den Master-Branch gestellt, sodass jemand anderes aus der Gruppe darüber schauen muss. Es wird versucht, dass jeweils nur eine Person an einem Branch arbeitet.
+* Master-Branch: Dieser Branch enthält unseren aktuellen, funktionierenden Stand.
+* Für jede User-Story/Task sowie jeden Bug wird ein eigener Branch erstellt. Nach dem Abschluss eines Task / eines Bugfixes wird ein Merge-Request an den Master-Branch gestellt. Der Merge-Request wird dann von jemanden aus der Gruppe reviewet, der nicht am Task beteiligt war. Es wird versucht, dass jeweils nur eine Person an einem Branch arbeitet. Name des Branches und des Merge-Request soll mit der Bezeichnung in YouTrack übereinstimmen.
 
 **kurze Git-Branch-Befehlsübersicht**
 
