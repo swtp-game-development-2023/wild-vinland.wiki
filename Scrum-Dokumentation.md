@@ -375,12 +375,12 @@ Funktioniert mit den Tasten k und l.<br>Aktuell nur die Map
 <td>Map-Generierung mit Anbindung an Unity</td>
 <td>
 
-@mbbl33, @tsdl49  
+@mbbl33, @tsdl49
 </td>
 <td>15h</td>
 <td>
 
-Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es gehlt die Verwendung der Eck- und Randtiles.
+Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt die Verwendung der Eck- und Randtiles.
 </td>
 </tr>
 <tr>
@@ -412,7 +412,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es gehlt di
 <td>Auch Spielerzustand laden</td>
 <td>
 
-@tsdl49 
+@tsdl49
 </td>
 <td>2h</td>
 <td>
@@ -423,7 +423,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es gehlt di
 <td>Sprint-Review und -Retrospektive:</td>
 <td colspan="4">
 
-@tsdl49 
+@tsdl49
 </td>
 </tr>
 </table>
