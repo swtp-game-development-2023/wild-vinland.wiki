@@ -405,7 +405,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 </td>
 <td>1h</td>
 <td>
-
+Für das zusätzliche Speichern des Spielerzustandes, ist es momentan nur nötig die Position und Rotation in der Spielwelt zu speichern. Dafür wird im SaveGame noch ein Vector3 für die Position und ein Quaternion für die Rotation hinzugefügt. Die Werte werden aus Transform des Spieler Objekts ausgelesen. Dafür werden neue Getter in der WorldHelper Klasse angelegt.
 </td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 </td>
 <td>2h</td>
 <td>
-
+Für das Laden der Spielerposition werden noch Setter der WorldHelper Klasse hinzugefügt und diese in der LoadMap() Funktion aufgerufen.
 </td>
 </tr>
 <tr>
