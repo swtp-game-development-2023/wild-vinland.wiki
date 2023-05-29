@@ -300,7 +300,7 @@ Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inven
 @tsdl49
 </td>
 <td>2h</td>
-<td>gelöst</td>
+<td>Problem war das die Tiletyps nicht ordentlich gesetzt waren, das wird jetzt beim Speichern vorher von den Tilemaps ausgelesen und sichergestellt das diese richtig in das Save Game übernommen werden.</td>
 </tr>
 <tr>
 <td>
