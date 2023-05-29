@@ -401,6 +401,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 <td>Auch Spielerzustand speichern</td>
 <td>
 
+@tsdl49 
 </td>
 <td>1h</td>
 <td>
@@ -423,9 +424,8 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 <td>Sprint-Review und -Retrospektive:</td>
 <td colspan="4">
 
-@tsdl49
 </td>
 </tr>
 </table>
 
-**Festzuhaltende Kenntnis:** Mit `AssetDatabase.LoadAssetAtPath<TileBase>(tilePath + "tileName.asset")` ist es möglich ein Tile zuladen und anschließend auf einer Map mit `.SetTile(vector, tileName)` zu platzieren (wichtig für Gebäudeplatzierung)
+**Festzuhaltende Kenntnis:** Mit `AssetDatabase.LoadAssetAtPath<TileBase>(tilePath + "tileName.asset")` ist es möglich ein Tile zuladen und anschließend auf einer Map mit `.SetTile(vector, tileName)` zu platzieren (wichtig für Gebäudeplatzierung).
