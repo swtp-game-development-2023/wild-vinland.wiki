@@ -134,7 +134,7 @@ Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inven
 [@tsdl49](#)
 </td>
 <td>-</td>
-<td>Die Welt lässt sich Speicher. Es fehlt noch Inventar und Spieler.</td>
+<td>Die Welt lässt sich Speichern. Es fehlt noch Inventar und Spieler.</td>
 </tr>
 <tr>
 <td>Ich möchte Laden. Ich möchte einen Spielstand laden können.</td>
@@ -144,7 +144,7 @@ Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inven
 @tsdl49
 </td>
 <td>-</td>
-<td>Noch ein Bug, was die Layer der Tiles betrifft.</td>
+<td>Noch ein Bug, was die Layer der Tiles betrifft. Nach dem Laden befinden Sich die Tiles in falschen Tilemaps.</td>
 </tr>
 <tr>
 <td>
