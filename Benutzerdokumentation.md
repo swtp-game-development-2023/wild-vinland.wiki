@@ -23,8 +23,8 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 | Taste | Titel | Beschreibung |
 |-------|-------|--------------|
-| K | Schnellspeichern | Speichert die Spielwelt |
-| L | Schnellladen | lädt die Spielwelt aus einer zuvor gespeicherten Speicherdatei und überschreibt die aktuelle Spielwelt |
+| K | Schnellspeichern | Speichert die Spielwelt und Position des Spielcharakters |
+| L | Schnellladen | lädt die Spielwelt und Spielerposition aus einer zuvor erstellten Speicherdatei und überschreibt die aktuelle Spielwelt |
 
 # Welt
 
@@ -40,7 +40,7 @@ Macht den Großteil der Insel aus, liegt zwischen Strand und Berg. Auf Gras kön
 
 ![image](uploads/6ce2e259f87a45965e5ab02fd9590968/image.png)
 
-Zentral auf der Insel, umgeben von Gras. Auf ihm können Steine und Erz spawnen.
+Ist zentral auf der Insel, umgeben von Gras. Auf ihm können Steine und Erz spawnen.
 
 ### Strand
 
