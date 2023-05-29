@@ -324,3 +324,108 @@ Funktioniert mit den Tasten k und l.<br>Aktuell nur die Map
 </tr>
 </table>
 
+# Sprint 3
+
+<table>
+<tr>
+<th colspan="5">Sprint 3</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">17.05.2023</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">30.05.2023</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td>Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen Eigenschaften spielen.</td>
+<td>Flackernde Striche der Tiles fixen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="2">Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können.</td>
+<td>Alternativen Algorithmus ausprobieren</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>Map-Generierung mit Anbindung an Unity</td>
+<td>
+
+@mbbl33, @tsdl49  
+</td>
+<td>15h</td>
+<td>
+
+Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es gehlt die Verwendung der Eck- und Randtiles.
+</td>
+</tr>
+<tr>
+<td>Ich möchte mich mit dem Charakter auf verschieden Weisen auf festem Boden bewegen können.</td>
+<td>Walkable Layers realisieren</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>Ich als Spieler möchte den Zustand der Welt, meines Charakters und meines Inventars speichern können.</td>
+<td>Auch Spielerzustand speichern</td>
+<td>
+
+</td>
+<td>1h</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>Ich möchte Laden.</td>
+<td>Auch Spielerzustand laden</td>
+<td>
+
+@tsdl49 
+</td>
+<td>2h</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>Sprint-Review und -Retrospektive:</td>
+<td colspan="4">
+
+@tsdl49 
+</td>
+</tr>
+</table>
+
+**Festzuhaltende Kenntnis:** Mit `AssetDatabase.LoadAssetAtPath<TileBase>(tilePath + "tileName.asset")` ist es möglich ein Tile zuladen und anschließend auf einer Map mit `.SetTile(vector, tileName)` zu platzieren (wichtig für Gebäudeplatzierung)
