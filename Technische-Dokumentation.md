@@ -22,7 +22,7 @@ Der Map-Generator generiert von der Mitte der Karte aus eine Insel.
 
 Die Insel hat einen Berg, ist von Strand umgeben. Zwischen Berg und Strand ist Gras.
 
-![image](uploads/cfdaaa2e0b6b3f8d5da09b3cbd2b7088/image.png)
+![image](uploads/7d3636d524a9e5de99e32e338aa00d9c/image.png)
 
 | Bezeichnung | Beschreibung | Wertebereich |
 |-------------|--------------|--------------|
