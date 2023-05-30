@@ -27,7 +27,7 @@ Die Insel hat einen Berg, ist von Strand umgeben. Zwischen Berg und Strand ist G
 | Bezeichnung | Beschreibung | Wertebereich |
 |-------------|--------------|--------------|
 | Edge Length | Die Kantenlänge der Karte. Die Zahl zum Quadrat ist die Gesamtzahl der Tiles. | 32-128 |
-| Use Seed | Ob bei der Map-Generierung ein eingebener Seed verwendet werden soll. Bei False wird die Systemzeit als Seed verwendet. | True/False |
+| Use Seed | Ob bei der Map-Generierung ein eingebener Seed verwendet werden soll. Bei False wird die Systemzeit als Seed verwendet. | true/false |
 | generateWorldOnStart | Beim Spielstart wird eine neue Map generiert, wenn `true` | true |
 | Seed | Bei Auswahl von `Use Seed` wird der eingegebene Seed zur Map-Generirung verwendet. | <span dir="">Int32.MinValue</span> - <span dir="">Int32.MaxValue</span> |
 | Permitted Devation From Mid | Die Abweichung des Startpunktes von der Mitte, von wo aus die Insel generiert wird. | 0%-100% |
