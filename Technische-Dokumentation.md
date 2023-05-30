@@ -28,11 +28,12 @@ Die Insel hat einen Berg, ist von Strand umgeben. Zwischen Berg und Strand ist G
 |-------------|--------------|--------------|
 | Edge Length | Die Kantenlänge der Karte. Die Zahl zum Quadrat ist die Gesamtzahl der Tiles. | 32-128 |
 | Use Seed | Ob bei der Map-Generierung ein eingebener Seed verwendet werden soll. Bei False wird die Systemzeit als Seed verwendet. | True/False |
+| generateWorldOnStart | Beim Spielstart wird eine neue Map generiert, wenn `true` | true |
 | Seed | Bei Auswahl von `Use Seed` wird der eingegebene Seed zur Map-Generirung verwendet. | <span dir="">Int32.MinValue</span> - <span dir="">Int32.MaxValue</span> |
 | Permitted Devation From Mid | Die Abweichung des Startpunktes von der Mitte, von wo aus die Insel generiert wird. | 0%-100% |
 | Percentage of Mountain | Wie viel Prozent der Landmasse Berg ist. | 0%-100% |
 | Percentage of Land | Wie viel Prozent der Karte Land ist. | 0%-100% |
-| Smoothness of Coast | Wie glatt die Küste der Insel ist. Bei kleinen Werten ist die  Küste rau und natürlich. Bei größeren Werten ist die Küste glatt und die Insel quadratisch. | 0.01%-100% |
+| Smoothness of Coast | Wie glatt die Küste der Insel ist. Bei kleinen Werten ist die Küste rau und natürlich. Bei größeren Werten ist die Küste glatt und die Insel quadratisch. | 0.01%-100% |
 | Percent of Wood | Wie viel Prozent der Grasfläche mit Bäumen bedeckt ist. | 0%-100% |
 | Percent of Stone | Wie viel Prozent der Bergfläche mit Stein bedeckt ist | 0%-100% |
 | Percent of Ore | Wie viel Prozent der Bergfläche mit Eisen bedeckt ist | 0%-100% |
