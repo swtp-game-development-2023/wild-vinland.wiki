@@ -28,7 +28,7 @@ Zu Beginn einer neuen Featureentwicklung:
 ```
 git fetch
 git checkout <branchname>
-git rebase origin/main`
+git rebase origin/main
 //gegebenenfalls Konflikte manuell beseitigen
 //dann fortsetzen mit git rebase --continue
 ```
