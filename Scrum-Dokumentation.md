@@ -420,6 +420,19 @@ Für das zusätzliche Speichern des Spielerzustandes, ist es momentan nur nötig
 Für das Laden der Spielerposition werden noch Setter der WorldHelper Klasse hinzugefügt und diese in der LoadMap() Funktion aufgerufen.
 </td>
 </tr>
+
+<tr>
+<td>Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können.</td>
+<td>Spielerspawn</td>
+<td>
+@tsdl49
+</td>
+<td>5h</td>
+<td>
+Beim Start des Spiels wird nun, wenn nicht schon vorher passiert Generate() aufgerufen um eine neue Spielwelt zu generieren. Mit der neuen WorldHelper Funktion GetRandomTileOfMap() wird eine spawnposition am Strand ausgewählt. Mit WorldHelper.SetPlayerPosition() wird das SpielerObjekt auf die ausgewählte Position gesetzt.
+</td>
+</tr>
+
 <tr>
 <td>Sprint-Review und -Retrospektive:</td>
 <td colspan="4">
