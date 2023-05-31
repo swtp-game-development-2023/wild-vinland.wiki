@@ -388,7 +388,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 
 @rsfr10
 </td>
-<td>3h</td>
+<td>1h 30m</td>
 <td>
 
 Noch nicht auf dem Master. Bug: in seltenen Fällen durchbricht der Spieler dennoch den
