@@ -434,8 +434,8 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 * Verbesserungsbedarf im
 
   Git-Workflow
-* wieder nicht alle Tickets auf Erledigt
-* Zukünftig mehr absprach, insbesondere vor Sprintende
+* Wieder nicht alle Tickets auf Erledigt
+* Zukünftig mehr Absprache, insbesondere vor Sprintende
 </td>
 </tr>
 </table>
@@ -445,114 +445,191 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 # Sprint 4
 
 <table>
-<thead>
-  <tr>
-    <th colspan="5">Sprint 4</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Beginn</td>
-    <td colspan="4">31.05.2023</td>
-  </tr>
-  <tr>
-    <td>Ende</td>
-    <td colspan="4">13.06.2023</td>
-  </tr>
-  <tr>
-    <td>User-Story</td>
-    <td>Task</td>
-    <td>Bearbeitet von</td>
-    <td>Benötigte Zeit</td>
-    <td>Fazit</td>
-  </tr>
-  <tr>
-    <td rowspan="2">WV-12 Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen Eigenschaften spielen.</td>
-    <td>WV-40 Flackernde Striche der Tiles fixen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-49 Collider finetuning</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-15 Ich möchte mich mit dem Charakter auf verschieden weisen auf festem Boden bewegen können.</td>
-    <td>WV-43 Walkable Layers realisieren</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="4">WV-16 Ich möchte Ressourcen abbauen</td>
-    <td>WV-45 Ressourcen-Prefabs erstellen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-48 Ressource an einer Position instanziieren</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-50 Ressourcen-Tile abbauen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-47 Spieler kann Ressourcen aufnehmen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="2">WV-19 Ich möchte, dass der Charakter ein Inventar hat.</td>
-    <td>WV-30 Inventar speichern</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-27 UI Inventar</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="3">WV-53 Ich möchte ein Startmenü haben, um das Spiel starten zu können.</td>
-    <td>WV-56 Designen und erstellen des UI Hauptmenü</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-58 Erstellen einer UI-Seite, um einen neuen Spielstand zu starten.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-59 Erstellen einer Ladenseite UI</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-67 Ich als Spieler möchte das Spiel pausieren können und ein Pausenmenü haben.</td>
-    <td>WV-69 Pausenmenü erstellen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Sprint-Review und -Retrospektive</td>
-    <td colspan="4"></td>
-  </tr>
-</tbody>
+<tr>
+<th colspan="5">Sprint 4</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">31.05.2023</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">13.06.2023</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td rowspan="2">WV-12 Ich als User möchte, auf einer vordefinierten Welt aus unterschiedlichen Elementen mit unterschiedlichen Eigenschaften spielen.</td>
+<td>WV-40 Flackernde Striche der Tiles fixen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-49 Collider finetuning</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-15 Ich möchte mich mit dem Charakter auf verschieden weisen auf festem Boden bewegen können.</td>
+<td>WV-43 Walkable Layers realisieren</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="4">WV-16 Ich möchte Ressourcen abbauen</td>
+<td>WV-45 Ressourcen-Prefabs erstellen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-48 Ressource an einer Position instanziieren</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-50 Ressourcen-Tile abbauen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-47 Spieler kann Ressourcen aufnehmen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="2">WV-19 Ich möchte, dass der Charakter ein Inventar hat.</td>
+<td>WV-30 Inventar speichern</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-27 UI Inventar</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="3">WV-53 Ich möchte ein Startmenü haben, um das Spiel starten zu können.</td>
+<td>WV-56 Designen und erstellen des UI Hauptmenü</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-58 Erstellen einer UI-Seite, um einen neuen Spielstand zu starten.</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-59 Erstellen einer Ladenseite UI</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-67 Ich als Spieler möchte das Spiel pausieren können und ein Pausenmenü haben.</td>
+<td>WV-69 Pausenmenü erstellen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>Sprint-Review und -Retrospektive</td>
+<td colspan="4">
+
+</td>
+</tr>
 </table>
+
