@@ -350,26 +350,24 @@ Funktioniert mit den Tasten k und l.<br>Aktuell nur die Map
 <td>Flackernde Striche der Tiles fixen</td>
 <td>
 
+@rsfr10 
 </td>
+<td>1h</td>
 <td>
 
-</td>
-<td>
+Nicht auf Master muss noch gemerged werden.<br>Problem: ist auf demselben Branch wie der
 
+Collider
+
+für das Wasser und dieser enthält noch einen Bug.
 </td>
 </tr>
 <tr>
 <td rowspan="2">Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können.</td>
 <td>Alternativen Algorithmus ausprobieren</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>-</td>
+<td>-</td>
+<td>gelöscht, da wir mit unserem Ansatz zufrieden waren</td>
 </tr>
 <tr>
 <td>Map-Generierung mit Anbindung an Unity</td>
@@ -388,12 +386,14 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 <td>Walkable Layers realisieren</td>
 <td>
 
+@rsfr10 
 </td>
+<td>3h</td>
 <td>
 
-</td>
-<td>
+Noch nicht auf dem Master. Bug: in seltenen Fällen durchbricht der Spieler dennoch den
 
+Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 </td>
 </tr>
 <tr>
@@ -401,12 +401,10 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 <td>Auch Spielerzustand speichern</td>
 <td>
 
-@tsdl49 
+@tsdl49
 </td>
 <td>1h</td>
-<td>
-Für das zusätzliche Speichern des Spielerzustandes, ist es momentan nur nötig die Position und Rotation in der Spielwelt zu speichern. Dafür wird im SaveGame noch ein Vector3 für die Position und ein Quaternion für die Rotation hinzugefügt. Die Werte werden aus Transform des Spieler Objekts ausgelesen. Dafür werden neue Getter in der WorldHelper Klasse angelegt.
-</td>
+<td>Für das zusätzliche Speichern des Spielerzustandes, ist es momentan nur nötig die Position und Rotation in der Spielwelt zu speichern. Dafür wird im SaveGame noch ein Vector3 für die Position und ein Quaternion für die Rotation hinzugefügt. Die Werte werden aus Transform des Spieler Objekts ausgelesen. Dafür werden neue Getter in der WorldHelper Klasse angelegt.</td>
 </tr>
 <tr>
 <td>Ich möchte Laden.</td>
@@ -416,23 +414,18 @@ Für das zusätzliche Speichern des Spielerzustandes, ist es momentan nur nötig
 @tsdl49
 </td>
 <td>2h</td>
-<td>
-Für das Laden der Spielerposition werden noch Setter der WorldHelper Klasse hinzugefügt und diese in der LoadMap() Funktion aufgerufen.
-</td>
+<td>Für das Laden der Spielerposition werden noch Setter der WorldHelper Klasse hinzugefügt und diese in der LoadMap() Funktion aufgerufen.</td>
 </tr>
-
 <tr>
 <td>Ich als User möchte bei einem neuen Spieldurchgang auf einer neu generierten Map spielen können.</td>
 <td>Spielerspawn</td>
 <td>
+
 @tsdl49
 </td>
 <td>5h</td>
-<td>
-Beim Start des Spiels wird nun, wenn nicht schon vorher passiert Generate() aufgerufen um eine neue Spielwelt zu generieren. Mit der neuen WorldHelper Funktion GetRandomTileOfMap() wird eine spawnposition am Strand ausgewählt. Mit WorldHelper.SetPlayerPosition() wird das SpielerObjekt auf die ausgewählte Position gesetzt.
-</td>
+<td>Beim Start des Spiels wird nun, wenn nicht schon vorher passiert Generate() aufgerufen um eine neue Spielwelt zu generieren. Mit der neuen WorldHelper Funktion GetRandomTileOfMap() wird eine spawnposition am Strand ausgewählt. Mit WorldHelper.SetPlayerPosition() wird das SpielerObjekt auf die ausgewählte Position gesetzt.</td>
 </tr>
-
 <tr>
 <td>Sprint-Review und -Retrospektive:</td>
 <td colspan="4">
