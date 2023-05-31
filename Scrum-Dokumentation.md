@@ -350,7 +350,7 @@ Funktioniert mit den Tasten k und l.<br>Aktuell nur die Map
 <td>Flackernde Striche der Tiles fixen</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>1h</td>
 <td>
@@ -386,7 +386,7 @@ Abgespeckte Version des eigenen Ansatzes für die Mapgenerierung.<br>Es fehlt di
 <td>Walkable Layers realisieren</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>3h</td>
 <td>
@@ -430,6 +430,12 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 <td>Sprint-Review und -Retrospektive:</td>
 <td colspan="4">
 
+* Die Map-Generierung ist auf einem guten Stand
+* Verbesserungsbedarf im
+
+  Git-Workflow
+* wieder nicht alle Tickets auf Erledigt
+* Zukünftig mehr absprach, insbesondere vor Sprintende
 </td>
 </tr>
 </table>
