@@ -130,7 +130,7 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
 | 9 | Coast Slider | Wie glatt die Küste der Insel ist. Bei kleinen Werten ist die Küste rau und natürlich. Bei größeren Werten ist die Küste glatt und die Insel quadratisch. |
 | 10 | Flowers Slider | Wie viel Prozent der Grasfläche mit Blumen bedeckt ist. |
 | 11 | Back Button | Zurück zum Hauptmenü. |
-
+Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Technische-Dokumentation#map-generator)
 ## Laden-Seite
 
 ![Load-Seite.drawio](uploads/b011a7b7ae52d3c4defffd189cc9725c/Load-Seite.drawio.png)
