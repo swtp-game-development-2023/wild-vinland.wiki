@@ -23,8 +23,9 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 | Taste | Titel | Beschreibung |
 |-------|-------|--------------|
-| K | Schnellspeichern | Speichert die Spielwelt und Position des Spielcharakters |
-| L | Schnellladen | lädt die Spielwelt und Spielerposition aus einer zuvor erstellten Speicherdatei und überschreibt die aktuelle Spielwelt |
+| \[K\] | Schnellspeichern | speichert die Spielwelt und Position des Spielcharakters |
+| \[L\] | Schnellladen | lädt die Spielwelt und Spielerposition aus einer zuvor erstellten Speicherdatei und überschreibt die aktuelle Spielwelt |
+| \[Esc\] | Pausenmenü | öffnet bzw. schließt das Pausenmenü. |
 
 # Welt
 
@@ -97,3 +98,35 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
 ### Eisenerz
 
 ## Items
+
+# Menüs
+
+## Hauptmenü
+
+![main_menu.drawio](uploads/fc75c3cd0820b947b15506fb9bae9003/main_menu.drawio.png)
+
+| Nummer | Name | Beschreibung |
+|--------|------|--------------|
+| 1 | New Game Button | Wechselt zur Seite, um ein neues Spiel zu starten. |
+| 2 | Load Game Button | Wechselt zur Seite, um ein Spiel zu laden. |
+| 3 | Credits Button | Wechselt zur Seite, um die Credits anzuzeigen. (nicht vorhanden) |
+| 4 | Exit Button | Beendet das Spiel (im fertigen Build, funktioniert in Unity nicht) |
+
+## Neues Spiel-Seite
+
+![new_game_menu.drawio__1\_](uploads/0838bafddeeeaabed3bb631a93cc4009/new_game_menu.drawio__1\_.png)
+
+| Nummer | Bezeichnung  | Beschreibung |
+|--------|--------------|--------------|
+| 1 | Start New Game Button | Startet ein neues Spiel mit den angegebenen Parametern |
+| 2 | Seed Input | Ermöglicht die Eingabe einer Zahl, anhand der die Map geriert, wird.<br>Wird nichts eingegeben, wird die aktuelle Systemzeit als Seed verwendet.<br>Um mit einem Seed dieselbe Karte zu erhalten, müssen auch die Sliderwerte gleich sein. |
+| 3 | Edge Length Slider | Die Kantenlänge der Karte, diese Zahl zum Quadrat, ist die Gesamtgröße der Karte. |
+| 4 | Tree Slider | Wie viel Prozent der Grasfläche mit Bäumen bedeckt ist. |
+| 5 | Stone Slider | Wie viel Prozent der Bergfläche mit Stein bedeckt ist. |
+| 6 | Ore Slider | Wie viel Prozent der Bergfläche mit Eisen bedeckt ist. |
+| 7 | Mountain Slider | Wie viel Prozent der Landmasse Berg ist. |
+| 8 | Land Slider | Wie viel Prozent der Karte Land ist. |
+| 9 | Coast Slider | Wie glatt die Küste der Insel ist. Bei kleinen Werten ist die Küste rau und natürlich. Bei größeren Werten ist die Küste glatt und die Insel quadratisch. |
+| 10 | Flowers Slider | Wie viel Prozent der Grasfläche mit Blumen bedeckt ist. |
+| 11 | Back Button | Zurück zum Hauptmenü. |
+
