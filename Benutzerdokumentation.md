@@ -107,8 +107,8 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
 
 | Nummer | Name | Beschreibung |
 |--------|------|--------------|
-| 1 | New Game Button | Wechselt zur Seite, um ein neues Spiel zu starten. |
-| 2 | Load Game Button | Wechselt zur Seite, um ein Spiel zu laden. |
+| 1 | New Game Button | Wechselt zur Seite, um ein neues Spiel zu starten.  [Neues Spiel-Seite](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#neues-spiel-seite) |
+| 2 | Load Game Button | Wechselt zur Seite, um ein Spiel zu laden. [Laden-Seite](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#laden-seite) |
 | 3 | Credits Button | Wechselt zur Seite, um die Credits anzuzeigen. (nicht vorhanden) |
 | 4 | Exit Button | Beendet das Spiel (im fertigen Build, funktioniert in Unity nicht) |
 | 5 | Sound Toggle | Pausiert/Startet alle Sounds |
@@ -131,8 +131,8 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
 | 10 | Flowers Slider | Wie viel Prozent der Grasfläche mit Blumen bedeckt ist. |
 | 11 | Back Button | Zurück zum Hauptmenü. |
 
-
 Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Technische-Dokumentation#map-generator)
+
 ## Laden-Seite
 
 ![Load-Seite.drawio](uploads/b011a7b7ae52d3c4defffd189cc9725c/Load-Seite.drawio.png)
