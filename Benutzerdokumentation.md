@@ -85,7 +85,7 @@ Zum Abbau von Eisenerz vorgesehen.
 
 ![image](uploads/1ad3a13562c908b61a3d377a8cc02bd4/image.png) ![image](uploads/c09243b6c455e7b0b299d12b0cc91205/image.png)
 
-Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
+Hat keinen praktischen Nutzen, sieht aber hübsch aus.
 
 # Collactable
 
@@ -107,7 +107,7 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus (siehe auch @mbbl33).
 
 | Nummer | Name | Beschreibung |
 |--------|------|--------------|
-| 1 | New Game Button | Wechselt zur Seite, um ein neues Spiel zu starten.  [Neues Spiel-Seite](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#neues-spiel-seite) |
+| 1 | New Game Button | Wechselt zur Seite, um ein neues Spiel zu starten. [Neues Spiel-Seite](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#neues-spiel-seite) |
 | 2 | Load Game Button | Wechselt zur Seite, um ein Spiel zu laden. [Laden-Seite](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#laden-seite) |
 | 3 | Credits Button | Wechselt zur Seite, um die Credits anzuzeigen. (nicht vorhanden) |
 | 4 | Exit Button | Beendet das Spiel (im fertigen Build, funktioniert in Unity nicht) |
