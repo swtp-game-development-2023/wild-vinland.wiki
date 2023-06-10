@@ -25,7 +25,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 |-------|-------|--------------|
 | \[K\] | Schnellspeichern | speichert die Spielwelt und Position des Spielcharakters |
 | \[L\] | Schnellladen | lädt die Spielwelt und Spielerposition aus einer zuvor erstellten Speicherdatei und überschreibt die aktuelle Spielwelt |
-| \[Esc\] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü ](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmenü). |
+| \[Esc\] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmenü). |
 
 # Welt
 
