@@ -25,7 +25,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 |-------|-------|--------------|
 | \[K\] | Schnellspeichern | speichert die Spielwelt und Position des Spielcharakters |
 | \[L\] | Schnellladen | lädt die Spielwelt und Spielerposition aus einer zuvor erstellten Speicherdatei und überschreibt die aktuelle Spielwelt |
-| \[Esc\] | Pausenmenü | öffnet bzw. schließt das Pausenmenü. |
+| \[Esc\] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü ](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmenü). |
 
 # Welt
 
@@ -141,4 +141,16 @@ Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Techni
 |--------|-------------|--------------|
 | 1 | Load Game Button | Lädt das angeklickte Save Game. |
 | 2 | Back Button | Zurück zum Hauptmenü. |
+
+## Pausenmenü
+
+![pausemenu.drawio](uploads/e35b9ce73d08173b11c6ae8e701ebcea/pausemenu.drawio.png)
+
+| Nummer | Bezeichnung | Beschreibung |
+|--------|-------------|--------------|
+| 1 | Zurück zum Spiel Button | Wechselt zurück zum Spiel. Alternativ mit \[Esc\] möglich. |
+| 2 | Save Button | Wechselt zur Seite, um ein Spiel zu speichern. |
+| 3 | Load Button | Wechselt zur Seite, um ein Spiel zu laden. [Laden-Seite](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#laden-seite) |
+| 4 | Zurück zum Hauptmenü Button | Bringt den Nutzer zurück zum Hauptmenü. |
+| 5 | Exit Button | Beendet das Spiel (im fertigen Build, funktioniert in Unity nicht) |
 
