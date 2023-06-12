@@ -580,37 +580,28 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 <td>WV-56 Designen und erstellen des UI Hauptmenü</td>
 <td>
 
+@mbbl33 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>2h 30m</td>
+<td>Hauptmenüseite  mit Hintergrund und Musik steht.</td>
 </tr>
 <tr>
 <td>WV-58 Erstellen einer UI-Seite, um einen neuen Spielstand zu starten.</td>
 <td>
 
+@mbbl33 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>4h</td>
+<td>Ist vorhanden. Hat einen Moment gedauert die Slider zu designen. Übergabe der Parameter an die nächste Scene ist etwas unsauber gelöst.</td>
 </tr>
 <tr>
 <td>WV-59 Erstellen einer Ladenseite UI</td>
 <td>
 
+@mbbl33 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>3h </td>
+<td>Vorhanden. Auch hier die Übergabe der Parameter an die nächste Scene ist etwas unsauber gelöst.</td>
 </tr>
 <tr>
 <td>WV-67 Ich als Spieler möchte das Spiel pausieren können und ein Pausenmenü haben.</td>
