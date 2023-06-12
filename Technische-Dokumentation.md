@@ -8,6 +8,7 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 - Map-Tileset[^1] : https://pixelhole.itch.io/pixelholes-overworld-tileset[ ](https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrYhttps://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY)
 - Soundtrack: https://www.youtube.com/watch?v=el0_8O52lf0 
 - Hauptemenü-Hintergrund: https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY
+- Ressourcen: https://cheekyinkling.itch.io/shikashis-fantasy-icons-pack
 
 Geplante Verwendung:
 
