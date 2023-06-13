@@ -92,10 +92,13 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus.
 ## Ressourcen
 
 ### Holz
+![wood_icon](uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
 
 ### Stein
+![stone_icon](uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
 
 ### Eisenerz
+![ore_icon](uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
 
 ## Items
 
