@@ -559,6 +559,7 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 <td>
 1d 7h
 </td>
+Speicher Funktionalität für Inventar Items und anpassen der Collectable und Inventar Klassen.
 <td>
 
 </td>
