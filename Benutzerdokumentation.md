@@ -92,15 +92,19 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus.
 # Collactable
 
 ## Ressourcen
+Ressourcen die in der Spielwelt gefunden werden können oder beim Abbauen von Ressourcen zurückgelassen werden.
 
 ### Holz
 ![wood_icon](uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+Wird von Bäumen zurückgelassen, wenn diese abgebaut werden.
 
 ### Stein
 ![stone_icon](uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
+Wird von Felsen zurückgelassen, wenn diese abgebaut werden.
 
 ### Eisenerz
 ![ore_icon](uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
+Wird von Erzvorkommen zurückgelassen, wenn diese abgebaut werden.
 
 ## Items
 
