@@ -77,9 +77,11 @@ Zum Abbau von Stein vorgesehen.
 
 ### Erz
 
-# ![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
+![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
 
 Zum Abbau von Eisenerz vorgesehen.
+
+#
 
 ### Dekoration
 
