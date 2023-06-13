@@ -554,10 +554,10 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 <td rowspan="2">WV-19 Ich möchte, dass der Charakter ein Inventar hat.</td>
 <td>WV-30 Inventar speichern</td>
 <td>
-
+@tsdl49 
 </td>
 <td>
-
+1d 7h
 </td>
 <td>
 
