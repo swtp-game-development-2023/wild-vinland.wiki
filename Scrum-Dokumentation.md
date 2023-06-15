@@ -444,7 +444,7 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 
 # Sprint 4
 
- Speicher Funktionalität für Inventar Items und anpassen der Collectable und Inventar Klassen.
+Speicher Funktionalität für Inventar Items und anpassen der Collectable und Inventar Klassen.
 
 <table>
 <tr>
@@ -470,7 +470,7 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 <td>WV-40 Flackernde Striche der Tiles fixen</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>1h 30m</td>
 <td>Wurde gefixt durch Verwendung einer neuen Kamera.</td>
@@ -489,7 +489,7 @@ Gelöscht von Richard @rsfr10 , weil er es Zeitlich nicht geschafft hat.
 <td>WV-43 Walkable Layers realisieren</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>2h</td>
 <td>
@@ -502,7 +502,7 @@ Der <span dir="">Bug vom letzten Sprint: Man kann aus den begrenzten Bereichen a
 <td>WV-45 Ressourcen-Prefabs erstellen</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>30m</td>
 <td>sind vorhanden</td>
@@ -511,7 +511,7 @@ Der <span dir="">Bug vom letzten Sprint: Man kann aus den begrenzten Bereichen a
 <td>WV-48 Ressource an einer Position instanziieren</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>-</td>
 <td>Teil eines anderen Tickets</td>
@@ -520,19 +520,19 @@ Der <span dir="">Bug vom letzten Sprint: Man kann aus den begrenzten Bereichen a
 <td>WV-50 Ressourcen-Tile abbauen</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>3h</td>
 <td>
 
-Nicht fertig Richart @rsfr10  hat zuspät angefangen und trotz mehrfachen Nachfragens beteuert es rechtzeitig zuschaffen.
+Nicht fertig Richart @rsfr10 hat zuspät angefangen und trotz mehrfachen Nachfragens beteuert es rechtzeitig zuschaffen.
 </td>
 </tr>
 <tr>
 <td>WV-47 Spieler kann Ressourcen aufnehmen</td>
 <td>
 
-[@rsfr10 ](#)@mbbl33 
+[@rsfr10 ](#)@mbbl33
 </td>
 <td>14h</td>
 <td>
@@ -554,7 +554,7 @@ Es können Ressourcen aufgesammelt werden. Die Positionszuweisung im Inventar is
 <td>WV-27 UI Inventar</td>
 <td>
 
-@jmgd52 @mbbl33 
+@jmgd52 @mbbl33
 </td>
 <td>10h</td>
 <td>Nicht Fertig, aber auf einem guten Stand.</td>
@@ -592,19 +592,17 @@ Es können Ressourcen aufgesammelt werden. Die Positionszuweisung im Inventar is
 <td>WV-69 Pausenmenü erstellen</td>
 <td>
 
-@jmgd52 @mbbl33  
+@jmgd52 @mbbl33
 </td>
+<td>4h 30m</td>
 <td>
 
-Vorhanden. Auf der Speichernseite gibt es ein Bug:<br> bei Eingabe eines Namens kommt es gelegentlich zu unterschiedlichen Fehlermeldungen.
-</td>
-<td>
-
+Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens kommt es gelegentlich zu unterschiedlichen Fehlermeldungen.
 </td>
 </tr>
 <tr>
 <td>Sprint-Review und -Retrospektive</td>
-<td colspan="4">Nochmehr Kommunikation. Tickets nicht von beginn an resevieren und auch Leuten wieder wegnehmen wenn diese  nichts machen.</td>
+<td colspan="4">Nochmehr Kommunikation. Tickets nicht von beginn an resevieren und auch Leuten wieder wegnehmen wenn diese nichts machen.</td>
 </tr>
 </table>
 
