@@ -17,6 +17,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 | \[⇧\] | Sprinten | Spieler bewegt sich schneller in angegebene Richtung. | ![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"} |
 | \[Strg\] | Schleichen | Spieler bewegt sich langsam in geduckter Form. | ![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"} |
 | \[I\] | Inventar | Öffnet das Inventar des Spielers |  |
+| \[B\] | Baumenü | Öffnet das Baumenü |  |
 | \[Links Klick\] | Hauen | Spieler schlägt nach vorne |  |
 
 ## Sonstige Steuerung
@@ -67,21 +68,21 @@ Nicht in Verwendung.
 
 ![image](uploads/27abb6720c8c8facca8cc2db8c56815e/image.png) ![image](uploads/632d4754f0366103fe8120c30bf01330/image.png)
 
-Zum Abbau von Holz vorgesehen.
+Zum Abbau von Holz.
 
 ### Stein
 
 ![image](uploads/d15ba1a58d61859705966cf0949b3313/image.png) ![image](uploads/18262b2d68792a1a9b08d087e8346405/image.png) ![image](uploads/22052ddf6192bf4cae981aeefffdaeec/image.png) ![image](uploads/81ae43fc8a689487a5a5c0282c1b19bb/image.png)
 
-Zum Abbau von Stein vorgesehen.
+Zum Abbau von Stein.
 
 ### Erz
 
 ![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
 
-Zum Abbau von Eisenerz vorgesehen.
+Zum Abbau von Eisenerz.
 
-#
+# 
 
 ### Dekoration
 
@@ -92,21 +93,54 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus.
 # Collactable
 
 ## Ressourcen
+
 Ressourcen die in der Spielwelt gefunden werden können oder beim Abbauen von Ressourcen zurückgelassen werden.
 
 ### Holz
-![wood_icon](uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
-Wird von Bäumen zurückgelassen, wenn diese abgebaut werden.
+
+![wood_icon](uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png) Wird von Bäumen zurückgelassen, wenn diese abgebaut werden.
 
 ### Stein
-![stone_icon](uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
-Wird von Felsen zurückgelassen, wenn diese abgebaut werden.
+
+![stone_icon](uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png) Wird von Felsen zurückgelassen, wenn diese abgebaut werden.
 
 ### Eisenerz
-![ore_icon](uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
-Wird von Erzvorkommen zurückgelassen, wenn diese abgebaut werden.
+
+![ore_icon](uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png) Wird von Erzvorkommen zurückgelassen, wenn diese abgebaut werden.
 
 ## Items
+
+Items sind nützliche Werkzeuge für den Spieler.
+
+# Gebäude
+
+## Anlegekai
+
+<table>
+<tr>
+<th>Bild</th>
+<th>Verwendungszweck</th>
+<th>Größe in Tiles</th>
+<th>Benötigtes Material</th>
+<th>Baubedingungen</th>
+</tr>
+<tr>
+<td>
+
+![image](uploads/e0b4ad1ed2390e994ed25cf1f35f83f1/image.png)
+</td>
+<td>Bau des Schiffs zu Flucht</td>
+<td>2</td>
+<td>-</td>
+<td>
+
+* oberes Feld Land
+
+
+* unteres Feld Wasser
+</td>
+</tr>
+</table>
 
 # Menüs
 
@@ -165,11 +199,11 @@ Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Techni
 
 ## Savemenü
 
-![savemenü.drawio](uploads/a715b06f173dfd830bb7ed9888492338/savemen%C3%BC.drawio.png)
+![pausenmenu.drawio](uploads/6a75b886a6659b9d437343bf01a4e665/pausenmenu.drawio.png)
 
 | Nummer | Bezeichnung | Beschreibung |
 |--------|-------------|--------------|
-| 1 | Save Button | Speichert Spielstand unter eingegebenem Namen. |
-| 2 | Back Button | Zurück zum Pausenmenü. |
-|  |  |  |
+| 1 | Eingabefeld | Hier muss ein Name für den Save eingeben werden, um zu speichern. |
+| 2 | Save Button | Speichert Spielstand unter eingegebenem Namen.<br>Ohne Eingabe ist der Save Button deaktiviert. |
+| 3 | Back Button | Zurück zum Pausenmenü. |
 
