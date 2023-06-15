@@ -129,14 +129,12 @@ Items sind nützliche Werkzeuge für den Spieler.
 
 ![image](uploads/e0b4ad1ed2390e994ed25cf1f35f83f1/image.png)
 </td>
-<td>Bau des Schiffs zu Flucht</td>
+<td>Bauort des Schiffs zu Flucht</td>
 <td>2</td>
 <td>-</td>
 <td>
 
 * oberes Feld Land
-
-
 * unteres Feld Wasser
 </td>
 </tr>
