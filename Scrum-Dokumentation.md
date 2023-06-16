@@ -444,8 +444,6 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 
 # Sprint 4
 
-Speicher Funktionalität für Inventar Items und anpassen der Collectable und Inventar Klassen.
-
 <table>
 <tr>
 <th colspan="5">Sprint 4</th>
@@ -479,7 +477,7 @@ Speicher Funktionalität für Inventar Items und anpassen der Collectable und In
 <td>WV-49 Collider finetuning</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>-</td>
 <td>In anderem Ticket mit erledigt.</td>
@@ -609,98 +607,161 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 # Sprint 5
 
 <table>
-<thead>
-  <tr>
-    <th colspan="5">Sprint 5</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Beginn</td>
-    <td colspan="4">14.06.2023</td>
-  </tr>
-  <tr>
-    <td>Ende</td>
-    <td colspan="4">28.06.2023</td>
-  </tr>
-  <tr>
-    <td>User-Story</td>
-    <td>Task</td>
-    <td>Bearbeitet von</td>
-    <td>Benötigte Zeit</td>
-    <td>Fazit</td>
-  </tr>
-  <tr>
-    <td>-</td>
-    <td>Kamerafix++</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-16 Ich möchte Ressourcen abbauen</td>
-    <td>WV-50 Ressourcenabbau</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="2">WV-19 Ich möchte, dass der Charakter ein Inventar hat.</td>
-    <td>WV-89 Verbesserung des Inventars beim Einsammeln von Items</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-27 UI Inventar</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="2">WV-75 Ich möchte zum Sieg des Spiels die Insel mit einem Schiff verlassen</td>
-    <td>WV-81 Spieler mit Schiff wegfahren lassen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-82 Schiffsbau</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="2">WV-77 Ich möchte Gebäude bauen können.</td>
-    <td>WV-79 mindestens ein Gebäude, welches über mindestens 2 Tiles</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-84 Baumenü UI</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="3">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
-    <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</tbody>
+<tr>
+<th colspan="5">Sprint 5</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">14.06.2023</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">28.06.2023</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td>-</td>
+<td>Kamerafix++</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-16 Ich möchte Ressourcen abbauen</td>
+<td>WV-50 Ressourcenabbau</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="2">WV-19 Ich möchte, dass der Charakter ein Inventar hat.</td>
+<td>WV-89 Verbesserung des Inventars beim Einsammeln von Items</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-27 UI Inventar</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="2">WV-75 Ich möchte zum Sieg des Spiels die Insel mit einem Schiff verlassen</td>
+<td>WV-81 Spieler mit Schiff wegfahren lassen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-82 Schiffsbau</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="2">WV-77 Ich möchte Gebäude bauen können.</td>
+<td>WV-79 mindestens ein Gebäude, welches über mindestens 2 Tiles</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-84 Baumenü UI</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td rowspan="3">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
+<td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
 </table>
+
