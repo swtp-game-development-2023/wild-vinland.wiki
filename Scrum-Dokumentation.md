@@ -477,12 +477,12 @@ Speicher Funktionalität für Inventar Items und anpassen der Collectable und In
 </tr>
 <tr>
 <td>WV-49 Collider finetuning</td>
-<td>-</td>
-<td>-</td>
 <td>
 
-Gelöscht von Richard @rsfr10 , weil er es Zeitlich nicht geschafft hat.
+@rsfr10 
 </td>
+<td>-</td>
+<td>In anderem Ticket mit erledigt.</td>
 </tr>
 <tr>
 <td>WV-15 Ich möchte mich mit dem Charakter auf verschieden weisen auf festem Boden bewegen können.</td>
