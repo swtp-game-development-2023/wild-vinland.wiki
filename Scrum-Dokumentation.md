@@ -763,5 +763,9 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 
 </td>
 </tr>
+  <tr>
+    <td>Sprint-Review und -Retrospektive</td>
+    <td colspan="4"></td>
+  </tr>
 </table>
 
