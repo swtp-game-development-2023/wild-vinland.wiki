@@ -16,7 +16,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 | \[D\] | Nach rechts laufen | - | ![](uploads/aec77be4281f757fd307ebb071bfd620/image.png){width="50"} |
 | \[⇧\] | Sprinten | Spieler bewegt sich schneller in angegebene Richtung. | ![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"} |
 | \[Strg\] | Schleichen | Spieler bewegt sich langsam in geduckter Form. | ![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"} |
-| \[I\] | Inventar | Öffnet das Inventar des Spielers |  |
+| \[TAB\] | Inventar | Öffnet das Inventar des Spielers |  |
 | \[B\] | Baumenü | Öffnet das Baumenü |  |
 | \[Links Klick\] | Hauen | Spieler schlägt nach vorne |  |
 
@@ -24,8 +24,8 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 | Taste | Titel | Beschreibung |
 |-------|-------|--------------|
-| \[K\] | Schnellspeichern | speichert die Spielwelt und Position des Spielcharakters |
-| \[L\] | Schnellladen | lädt die Spielwelt und Spielerposition aus einer zuvor erstellten Speicherdatei und überschreibt die aktuelle Spielwelt |
+| \[K\] | Schnellspeichern | Speichert im Schnellspeicherstand |
+| \[L\] | Schnellladen | lädt den Schnellspeicherstand |
 | \[Esc\] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmen%C3%BC). |
 
 # Welt
