@@ -275,7 +275,6 @@ Spielt Erika.
 
 <div>
 
-
 </div>
 </div></td>
 <td>
@@ -362,4 +361,16 @@ Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Techni
 | 1 | Eingabefeld | Hier muss ein Name für den Save eingeben werden, um zu speichern. |
 | 2 | Save Button | Speichert Spielstand unter eingegebenem Namen.<br>Ohne Eingabe ist der Save Button deaktiviert. |
 | 3 | Back Button | Zurück zum Pausenmenü. |
+
+# Ingame UI
+
+## Inventar
+
+Der Spieler hat ein Inventar mit 20 Slots, in diesen Slots kann bis zu 10-mal die gleiche Ressource gestapelt werden. ![inventar.drawio](uploads/c1fb4a5f037f5364f623f46ec70a9df3/inventar.drawio.png)
+
+| Nummer | Beschreibung |
+|--------|--------------|
+| 1 | Icon der enthaltenen Ressource. |
+| 2 | Menge der Ressource |
+| 3 | Leerer Slot |
 
