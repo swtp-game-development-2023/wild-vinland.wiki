@@ -94,7 +94,7 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus.
 
 ## Ressourcen
 
-Ressourcen die in der Spielwelt gefunden werden können oder beim Abbauen von Ressourcen zurückgelassen werden.
+Ressourcen, die in der Spielwelt gefunden werden können oder beim Abbauen von Ressourcen zurückgelassen werden.
 
 ### Holz
 
@@ -236,7 +236,7 @@ Spielt Erika.
 </tr>
 </table>
 
-## Holzfäller - Stonecuttor
+## Steinmetz - Stonecuttor
 
 <table>
 <tr>
@@ -374,12 +374,11 @@ Der Spieler hat ein Inventar mit 20 Slots, in diesen Slots kann bis zu 10-mal di
 | 2 | Menge der Ressource |
 | 3 | Leerer Slot |
 
-
 ## Baumenü
-Wenn genügen Ressourcen im Inventar vorhanden sind, wird der entsprechende Gebäude-Button aktiviert.
-Das Gebäude kann nun nach seinen Bauregeln platziert werden.
 
-[baumenü.drawio](uploads/54894e82ad0fbf010d61857b4d238def/baumenü.drawio)
+Wenn genügen Ressourcen im Inventar vorhanden sind, wird der entsprechende Gebäude-Button aktiviert. Das Gebäude kann nun nach seinen Bauregeln platziert werden.
+
+[baumenü.drawio](uploads/54894e82ad0fbf010d61857b4d238def/baumen%C3%BC.drawio)
 
 | Nummer | Beschreibung |
 |--------|--------------|
@@ -387,3 +386,4 @@ Das Gebäude kann nun nach seinen Bauregeln platziert werden.
 | 2 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#windm%C3%BChle-windmill |
 | 3 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#holzf%C3%A4ller-lumberman |
 | 4 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
+
