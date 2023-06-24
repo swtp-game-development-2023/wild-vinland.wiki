@@ -114,7 +114,7 @@ Items sind nützliche Werkzeuge für den Spieler.
 
 # Gebäude
 
-## Anlegekai
+## Anlegekai - Dock
 
 <table>
 <tr>
@@ -129,14 +129,173 @@ Items sind nützliche Werkzeuge für den Spieler.
 
 ![image](uploads/e0b4ad1ed2390e994ed25cf1f35f83f1/image.png)
 </td>
-<td>Bauort des Schiffs zu Flucht</td>
+<td>Bauort des Schiffs zu Flucht.</td>
 <td>2</td>
 <td>-</td>
 <td>
 
-* oberes Feld Land
-* unteres Feld Wasser
+* oberes Feld Land für das Haus
+* unteres Feld Wasser für den Steg
+* ein freies Wasserfeld als Spawnbereich für das Schiff
+
+![image](uploads/43419fe836bbc4ac0023f172a2d3793c/image.png)
 </td>
+</tr>
+</table>
+
+## Windmühle
+
+<table>
+<tr>
+<th>
+
+<div>Bild</div></th>
+<th>
+
+<div>Verwendungszweck</div></th>
+<th>
+
+<div>Größe in Tiles</div></th>
+<th>
+
+<div>Benötigtes Material</div></th>
+<th>
+
+<div>Baubedingungen</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+![image](uploads/bac18d496218cf16d260fbaad7b55ed5/image.png)
+
+</div></td>
+<td>
+
+<div>
+
+Für Getreide und Ewiggestrige.
+
+Spielt Erika.
+
+</div></td>
+<td>
+
+<div>2</div></td>
+<td>
+
+<div>-</div></td>
+<td>
+
+<div>Ein Land Tile welches nicht Berg ist.</div></td>
+</tr>
+</table>
+
+## Holzfäller - Lumberman
+
+<table>
+<tr>
+<th>
+
+<div>Bild</div></th>
+<th>
+
+<div>Verwendungszweck</div></th>
+<th>
+
+<div>Größe in Tiles</div></th>
+<th>
+
+<div>Benötigtes Material</div></th>
+<th>Baubedingungen</th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+![image](uploads/36dd56d8cae6b9eda29735fb671f983a/image.png)
+
+</div></td>
+<td>
+
+<div>Holzgenerierung</div></td>
+<td>1</td>
+<td>
+
+<div>
+
+* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+
+</div></td>
+<td>
+
+* Ein beliebiges Landtile
+</td>
+</tr>
+</table>
+
+## Holzfäller - Stonecuttor
+
+<table>
+<tr>
+<th>
+
+<div>
+
+<div>Bild</div>
+</div></th>
+<th>
+
+<div>
+
+<div>Verwendungszweck</div>
+</div></th>
+<th>
+
+<div>
+
+<div>Größe in Tiles</div>
+</div></th>
+<th>
+
+<div>
+
+<div>Benötigtes Material</div>
+</div></th>
+<th>
+
+<div>Baubedingungen</div></th>
+</tr>
+<tr>
+<td>
+
+<div>
+
+<div>
+
+![image](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAA1CAIAAACMWC9eAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAASdEVYdFNvZnR3YXJlAEdyZWVuc2hvdF5VCAUAAAFZSURBVGhD7Y8xTgQxEAR5BAEPQMSEJJduzE8IeNJ9gufRaOWSr8eas1kCDkaqaNzTU77bztsv5O9qPdw/RiyzSmmtsKxl58X76SViGWE9OaUVqhKuaFm1OD0972DApB9+vL0a1iPsVk9phSq71XOhZWuCMwlDrYhZCrslMCmtVS2m/YEdqxbJU48ZCAsICwhMSmsig8lYy/bFzNPwFcxgCCalFSQimFxoUTFzhkwPr3ZP8AQWEJiUVre7YwGByS1oxXYmCaz30ABmICwgWC+t41oJhMGqdywjLCDMUhAurZAxJ0H4ihZPYNXCqncsI6xHWEDwVFoTVTx9aQFTiAt2fh4akj9jUlqt4ftabCZaTHria5wk5ZiUVpsk5ZiUVpsk5Zj8M60ImaQck9JqmaQck2Wt4yTlmJRWIynH5Ba0gBxY4AjWLCwgSqthzcICYqwFtj/EVn6A8/YJHRnBuoOSmK0AAAAASUVORK5CYII=)
+
+</div>
+</div></td>
+<td>
+
+<div>
+
+<div>Steingenerierung</div>
+</div></td>
+<td>
+
+<div>1</div></td>
+<td>-</td>
+<td>
+
+<div>
+
+* Ein beliebiges Landtile
+
+</div></td>
 </tr>
 </table>
 
