@@ -366,7 +366,9 @@ Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Techni
 
 ## Inventar
 
-Der Spieler hat ein Inventar mit 20 Slots, in diesen Slots kann bis zu 10-mal die gleiche Ressource gestapelt werden. ![inventar.drawio](uploads/c1fb4a5f037f5364f623f46ec70a9df3/inventar.drawio.png)
+Der Spieler hat ein Inventar mit 20 Slots, in diesen Slots kann bis zu 10-mal die gleiche Ressource gestapelt werden. 
+
+![inventar.drawio](uploads/c1fb4a5f037f5364f623f46ec70a9df3/inventar.drawio.png)
 
 | Nummer | Beschreibung |
 |--------|--------------|
