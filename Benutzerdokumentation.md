@@ -382,8 +382,8 @@ Wenn gen√ºgen Ressourcen im Inventar vorhanden sind, wird der entsprechende Geb√
 
 | Nummer | Beschreibung |
 |--------|--------------|
-| 1 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
-| 2 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#windm%C3%BChle-windmill |
-| 3 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#holzf%C3%A4ller-lumberman |
-| 4 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
+| 1 | [Dock](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock) |
+| 2 | [Windmill](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#windm%C3%BChle-windmill) |
+| 3 | [Lumberman](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#holzf%C3%A4ller-lumberman) |
+| 4 | [Stonecuttor](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#steinmetz-stonecuttor) |
 
