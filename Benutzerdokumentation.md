@@ -378,7 +378,7 @@ Der Spieler hat ein Inventar mit 20 Slots, in diesen Slots kann bis zu 10-mal di
 
 Wenn genügen Ressourcen im Inventar vorhanden sind, wird der entsprechende Gebäude-Button aktiviert. Das Gebäude kann nun nach seinen Bauregeln platziert werden.
 
-[baumenü.drawio](uploads/54894e82ad0fbf010d61857b4d238def/baumen%C3%BC.drawio)
+![baumen%C3%BC.drawio](uploads/2876ece36217c612481b6f967f729bc4/baumen%C3%BC.drawio.png)
 
 | Nummer | Beschreibung |
 |--------|--------------|
