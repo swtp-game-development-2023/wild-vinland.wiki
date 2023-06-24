@@ -384,6 +384,6 @@ Das Gebäude kann nun nach seinen Bauregeln platziert werden.
 | Nummer | Beschreibung |
 |--------|--------------|
 | 1 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
-| 2 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
-| 3 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
+| 2 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#windm%C3%BChle-windmill |
+| 3 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#holzf%C3%A4ller-lumberman |
 | 4 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
