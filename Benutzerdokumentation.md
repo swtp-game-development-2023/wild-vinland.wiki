@@ -143,7 +143,7 @@ Items sind nützliche Werkzeuge für den Spieler.
 </tr>
 </table>
 
-## Windmühle
+## Windmühle - Windmill
 
 <table>
 <tr>
@@ -383,6 +383,7 @@ Das Gebäude kann nun nach seinen Bauregeln platziert werden.
 
 | Nummer | Beschreibung |
 |--------|--------------|
-| 1 | Icon der enthaltenen Ressource. |
-| 2 | Menge der Ressource |
-| 3 | Leerer Slot |
+| 1 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
+| 2 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
+| 3 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
+| 4 | https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#anlegekai-dock |
