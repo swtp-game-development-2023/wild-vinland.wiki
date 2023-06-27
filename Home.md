@@ -1,7 +1,7 @@
 ![](https://user-images.githubusercontent.com/107433517/233335758-a2447b02-b210-4c22-86a7-3295c5105433.png)
 
 Willkommen zu Wild-Vinland, einem spannenden Survival-Aufbauspiel, das im Rahmen unseres SWTP-Projekts im Sommersemester 2023 entstanden ist. In diesem Spiel tauchen Sie ein in eine Welt voller Abenteuer, in der Sie als gestrandet Wikinger eine Siedlung in einer Wildwest-Wikinger-Umgebung errichten und gegen die Herausforderungen des Überlebens kämpfen. Sammeln Sie Ressourcen, errichten Sie Gebäude und bleiben Sie am Leben, bis Sie ein Schiff für Ihre Flucht errichten können. Nachfolgend finden Sie eine ausführliche Dokumentation.
-![image](uploads/7a58f9b9f47370e213a5323c88483dcc/image.png)
+![image](uploads/93e074ef0d0278ac7c6990b4131cf18f/image.png)
 
 [**Scrum Dokumentation**](Scrum-Dokumentation): Dokumentation der einzelnen Sprints und unseres Vorgehens in Scrum.
 
