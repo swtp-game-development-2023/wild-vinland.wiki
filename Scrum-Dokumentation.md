@@ -630,7 +630,7 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 <td>Kamerafix++</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>2h 40m</td>
 <td>gelöst, durch Tile-Atlas</td>
@@ -640,7 +640,7 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 <td>WV-50 Ressourcenabbau</td>
 <td>
 
-@rsfr10 @mbbl33  
+@rsfr10 @mbbl33
 </td>
 <td>14h</td>
 <td>Ressourcen sind nun abbaubar. Ressourcen sind nicht länger Tiles sondern GameObjects</td>
@@ -650,7 +650,7 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 <td>WV-89 Verbesserung des Inventars beim Einsammeln von Items</td>
 <td>
 
-@mbbl33 
+@mbbl33
 </td>
 <td>-</td>
 <td>
@@ -662,7 +662,7 @@ In andrem Ticket mit bearbeitet.<br>Items stacken jetzt korrekt und bei vollem I
 <td>WV-27 UI Inventar</td>
 <td>
 
-@mbbl33 @jmgd52 
+@mbbl33 @jmgd52
 </td>
 <td>24h 15m</td>
 <td>
@@ -687,7 +687,7 @@ Funktioniert jetzt. War aufwändiger als gedacht aufgrund von WV-89.<br>Das Inve
 <td>WV-82 Schiffsbau</td>
 <td>
 
-@rsfr10 
+@rsfr10
 </td>
 <td>-</td>
 <td>angefangen</td>
@@ -697,7 +697,7 @@ Funktioniert jetzt. War aufwändiger als gedacht aufgrund von WV-89.<br>Das Inve
 <td>WV-79 mindestens ein Gebäude, welches über mindestens 2 Tiles</td>
 <td>
 
-@mbbl33 
+@mbbl33
 </td>
 <td>14h</td>
 <td>Gebäude können nun platziert werden. Infrastruktur für weitere Gebäude steht.</td>
@@ -706,7 +706,7 @@ Funktioniert jetzt. War aufwändiger als gedacht aufgrund von WV-89.<br>Das Inve
 <td>WV-84 Baumenü UI</td>
 <td>
 
-@mbbl33 
+@mbbl33
 </td>
 <td>4h</td>
 <td>
@@ -719,7 +719,7 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
 <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
 <td>
 
-@tsdl49 
+@tsdl49
 </td>
 <td>-</td>
 <td>in Bearbeitung</td>
@@ -744,7 +744,7 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
 </tr>
 <tr>
 <td>Sprint-Review und -Retrospektive</td>
-<td colspan="4">Bester Sprint mit dem meisten zuwachs an Content.</td>
+<td colspan="4">Bester Sprint mit dem meisten zuwachs an Content. Das Speichern ist Kaputt, fehler war es unter anderem Ressourcen ursprünglich als Tiles aufzufassen.</td>
 </tr>
 </table>
 
