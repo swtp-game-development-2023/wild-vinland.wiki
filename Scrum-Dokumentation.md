@@ -748,3 +748,100 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
 </tr>
 </table>
 
+# Sprint 6
+
+<table>
+<thead>
+  <tr>
+    <th colspan="5">Sprint 6</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Beginn</td>
+    <td colspan="4">28.06.23</td>
+  </tr>
+  <tr>
+    <td>Ende</td>
+    <td colspan="4">12.07.23</td>
+  </tr>
+  <tr>
+    <td>User-Story</td>
+    <td>Task</td>
+    <td>Bearbeitet von</td>
+    <td>Benötigte Zeit</td>
+    <td>Fazit</td>
+  </tr>
+  <tr>
+    <td rowspan="4">ohne Kategorie</td>
+    <td>WV-93 Gitlab Ci continuous delivery</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-98 Icon zum Starten des Spiels</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-91 Laden Ore Stone Inventar</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
+    <td>WV-97 Ressourcen für Gebäude abziehen</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-75 Ich möchte zum Sieg des Spiels die Insel mit einem Schiff verlassen</td>
+    <td>WV-81 Spieler mit Schiff wegfahren lassen</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
+    <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-95 Ressourcen Collider</td>
+    <td>WV-96 Collider für die verschiedenen Ressourcen anpassen</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Sprint-Review und -Retrospektive</td>
+    <td colspan="4"></td>
+  </tr>
+</tbody>
+</table>
