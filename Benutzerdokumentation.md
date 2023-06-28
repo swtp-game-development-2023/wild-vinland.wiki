@@ -8,17 +8,99 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 ![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png){width="50"} Der Spielcharakter wippt im Idle fröhlich auf und ab.
 
-| Taste | Titel | Beschreibung | Bild |
-|-------|-------|--------------|------|
-| \[W\] | Nach oben laufen | - | - |
-| \[A\] | Nach unten laufen | - | - |
-| \[S\] | Nach links laufen | - | ![](uploads/1ba217a3fbca863d1b75143e2f068275/image.png){width="50"} |
-| \[D\] | Nach rechts laufen | - | ![](uploads/aec77be4281f757fd307ebb071bfd620/image.png){width="50"} |
-| \[⇧\] | Sprinten | Spieler bewegt sich schneller in angegebene Richtung. | ![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"} |
-| \[Strg\] | Schleichen | Spieler bewegt sich langsam in geduckter Form. | ![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"} |
-| \[TAB\] | Inventar | Öffnet das Inventar des Spielers |  |
-| \[B\] | Baumenü | Öffnet das Baumenü |  |
-| \[Links Klick\] | Hauen | Spieler schlägt nach vorne |  |
+<table>
+<tr>
+<th>Taste</th>
+<th>Titel</th>
+<th>Beschreibung</th>
+<th>Bild</th>
+</tr>
+<tr>
+<td>\[W\]</td>
+<td>Nach oben laufen</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>\[A\]</td>
+<td>Nach unten laufen</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>\[S\]</td>
+<td>Nach links laufen</td>
+<td>-</td>
+<td>
+
+![](uploads/1ba217a3fbca863d1b75143e2f068275/image.png){width="50"}
+</td>
+</tr>
+<tr>
+<td>\[D\]</td>
+<td>Nach rechts laufen</td>
+<td>-</td>
+<td>
+
+![](uploads/aec77be4281f757fd307ebb071bfd620/image.png){width="50"}
+</td>
+</tr>
+<tr>
+<td>\[⇧\]</td>
+<td>Sprinten</td>
+<td>Spieler bewegt sich schneller in angegebene Richtung.</td>
+<td>
+
+![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"}
+</td>
+</tr>
+<tr>
+<td>\[Strg\]</td>
+<td>Schleichen</td>
+<td>Spieler bewegt sich langsam in geduckter Form.</td>
+<td>
+
+![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"}
+</td>
+</tr>
+<tr>
+<td>\[TAB\]</td>
+<td>Inventar</td>
+<td>Öffnet das Inventar des Spielers</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>\[B\]</td>
+<td>Baumenü</td>
+<td>Öffnet das Baumenü</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>\[Links Klick\]</td>
+<td>Hauen</td>
+<td>Spieler schlägt nach vorne</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>\[E\]</td>
+<td>Interagieren</td>
+<td>
+
+Interagieren
+
+mit z.B. Dock
+</td>
+<td>
+
+</td>
+</tr>
+</table>
 
 ## Sonstige Steuerung
 
@@ -62,7 +144,7 @@ Umgibt die Insel und kann vom Spielcharakter nicht betreten werden.
 
 Nicht in Verwendung.
 
-## Umgebung
+## Umgebung - Famables
 
 ### Bäume
 
@@ -94,7 +176,7 @@ Hat keinen praktischen Nutzen, sieht aber hübsch aus.
 
 ## Ressourcen
 
-Ressourcen, die in der Spielwelt gefunden werden können oder beim Abbauen von Ressourcen zurückgelassen werden.
+Ressourcen,  können beim Abbauen von Farmables zurückgelassen werden.
 
 ### Holz
 
@@ -173,11 +255,7 @@ Items sind nützliche Werkzeuge für den Spieler.
 </div></td>
 <td>
 
-<div>
-
-Für Getreide und Ewiggestrige.
-
-</div></td>
+<div>Für Getreide und Ewiggestrige.</div></td>
 <td>
 
 <div>2</div></td>
