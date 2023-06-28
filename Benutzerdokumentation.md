@@ -177,8 +177,6 @@ Items sind nützliche Werkzeuge für den Spieler.
 
 Für Getreide und Ewiggestrige.
 
-Spielt Erika.
-
 </div></td>
 <td>
 
