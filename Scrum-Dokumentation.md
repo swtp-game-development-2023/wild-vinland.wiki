@@ -630,50 +630,44 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 <td>Kamerafix++</td>
 <td>
 
+@rsfr10 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>2h 40m</td>
+<td>gelöst, durch Tile-Atlas</td>
 </tr>
 <tr>
 <td>WV-16 Ich möchte Ressourcen abbauen</td>
 <td>WV-50 Ressourcenabbau</td>
 <td>
 
+@rsfr10 @mbbl33  
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>14h</td>
+<td>Ressourcen sind nun abbaubar. Ressourcen sind nicht länger Tiles sondern GameObjects</td>
 </tr>
 <tr>
 <td rowspan="2">WV-19 Ich möchte, dass der Charakter ein Inventar hat.</td>
 <td>WV-89 Verbesserung des Inventars beim Einsammeln von Items</td>
 <td>
 
+@mbbl33 
 </td>
+<td>-</td>
 <td>
 
-</td>
-<td>
-
+In andrem Ticket mit bearbeitet.<br>Items stacken jetzt korrekt und bei vollem Inventar werden Items korrekt zurück gelassen.
 </td>
 </tr>
 <tr>
 <td>WV-27 UI Inventar</td>
 <td>
 
+@mbbl33 @jmgd52 
 </td>
+<td>24h 15m</td>
 <td>
 
-</td>
-<td>
-
+Funktioniert jetzt. War aufwändiger als gedacht aufgrund von WV-89.<br>Das Inventar ist akutell nicht optimal gelöst.
 </td>
 </tr>
 <tr>
@@ -693,37 +687,31 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 <td>WV-82 Schiffsbau</td>
 <td>
 
+@rsfr10 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>-</td>
+<td>angefangen</td>
 </tr>
 <tr>
 <td rowspan="2">WV-77 Ich möchte Gebäude bauen können.</td>
 <td>WV-79 mindestens ein Gebäude, welches über mindestens 2 Tiles</td>
 <td>
 
+@mbbl33 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>14h</td>
+<td>Gebäude können nun platziert werden. Infrastruktur für weitere Gebäude steht.</td>
 </tr>
 <tr>
 <td>WV-84 Baumenü UI</td>
 <td>
 
+@mbbl33 
 </td>
+<td>4h</td>
 <td>
 
-</td>
-<td>
-
+Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude platziert werden.
 </td>
 </tr>
 <tr>
@@ -731,41 +719,32 @@ Vorhanden. Auf der Speichernseite gibt es ein Bug:<br>bei Eingabe eines Namens k
 <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
 <td>
 
+@tsdl49 
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>-</td>
+<td>in Bearbeitung</td>
 </tr>
 <tr>
 <td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
 <td>
 
+[@tsdl49](#)
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>-</td>
+<td>in Bearbeitung</td>
 </tr>
 <tr>
 <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
 <td>
 
+[@tsdl49](#)
 </td>
-<td>
-
-</td>
-<td>
-
-</td>
+<td>-</td>
+<td>in Bearbeitung</td>
 </tr>
-  <tr>
-    <td>Sprint-Review und -Retrospektive</td>
-    <td colspan="4"></td>
-  </tr>
+<tr>
+<td>Sprint-Review und -Retrospektive</td>
+<td colspan="4">Bester Sprint mit dem meisten zuwachs an Content.</td>
+</tr>
 </table>
 
