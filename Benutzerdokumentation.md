@@ -16,19 +16,19 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <th>Bild</th>
 </tr>
 <tr>
-<td>\\\[W\\\]</td>
+<td>\[W\]</td>
 <td>Nach oben laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>\\\[A\\\]</td>
+<td>\[A\]</td>
 <td>Nach unten laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>\\\[S\\\]</td>
+<td>\[S\]</td>
 <td>Nach links laufen</td>
 <td>-</td>
 <td>
@@ -37,7 +37,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[D\\\]</td>
+<td>\[D\]</td>
 <td>Nach rechts laufen</td>
 <td>-</td>
 <td>
@@ -46,7 +46,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[⇧\\\]</td>
+<td>\[⇧\]</td>
 <td>Sprinten</td>
 <td>Spieler bewegt sich schneller in angegebene Richtung.</td>
 <td>
@@ -55,7 +55,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[Strg\\\]</td>
+<td>\[Strg\]</td>
 <td>Schleichen</td>
 <td>Spieler bewegt sich langsam in geduckter Form.</td>
 <td>
@@ -64,7 +64,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[TAB\\\]</td>
+<td>\[TAB\]</td>
 <td>Inventar</td>
 <td>Öffnet das Inventar des Spielers</td>
 <td>
@@ -72,7 +72,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[B\\\]</td>
+<td>\[B\]</td>
 <td>Baumenü</td>
 <td>Öffnet das Baumenü</td>
 <td>
@@ -80,7 +80,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[Links Klick\\\]</td>
+<td>\[Links Klick\]</td>
 <td>Hauen</td>
 <td>Spieler schlägt nach vorne</td>
 <td>
@@ -88,7 +88,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[E\\\]</td>
+<td>\[E\]</td>
 <td>Interagieren</td>
 <td>
 
@@ -213,7 +213,12 @@ Items sind nützliche Werkzeuge für den Spieler.
 </td>
 <td>Bauort des Schiffs zu Flucht.</td>
 <td>2</td>
-<td>-</td>
+<td>
+
+* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+* 3 ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
+* 3 ![ore_icon](/rsfr10/wild-vinland/-/wikis/uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
+</td>
 <td>
 
 * oberes Feld Land für das Haus
@@ -255,13 +260,15 @@ Items sind nützliche Werkzeuge für den Spieler.
 </div></td>
 <td>
 
-<div>Für Getreide und Ewiggestrige.</div></td>
+<div>Für Getreide</div></td>
 <td>
 
 <div>2</div></td>
 <td>
 
-<div>-</div></td>
+* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+* 5 ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
+</td>
 <td>
 
 <div>Ein Land Tile welches nicht Berg ist.</div></td>
@@ -351,7 +358,8 @@ Items sind nützliche Werkzeuge für den Spieler.
 
 <div>
 
-</div>
+</div>![image](uploads/0f32e3999d41efbfd7ed13b7727f659d/image.png)
+
 </div></td>
 <td>
 
@@ -362,7 +370,11 @@ Items sind nützliche Werkzeuge für den Spieler.
 <td>
 
 <div>1</div></td>
-<td>-</td>
+<td>
+
+* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+* 5 ![ore_icon](/rsfr10/wild-vinland/-/wikis/uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
+</td>
 <td>
 
 <div>
