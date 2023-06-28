@@ -812,21 +812,19 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
     <td></td>
   </tr>
   <tr>
-    <td>WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
+    <td rowspan="3">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
     <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
     <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
     <td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
     <td></td>
     <td></td>
