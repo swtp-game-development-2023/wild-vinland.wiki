@@ -16,19 +16,19 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <th>Bild</th>
 </tr>
 <tr>
-<td>\\\[W\\\]</td>
+<td>\\\\\\\[W\\\\\\\]</td>
 <td>Nach oben laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>\\\[A\\\]</td>
+<td>\\\\\\\[A\\\\\\\]</td>
 <td>Nach unten laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>\\\[S\\\]</td>
+<td>\\\\\\\[S\\\\\\\]</td>
 <td>Nach links laufen</td>
 <td>-</td>
 <td>
@@ -37,7 +37,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[D\\\]</td>
+<td>\\\\\\\[D\\\\\\\]</td>
 <td>Nach rechts laufen</td>
 <td>-</td>
 <td>
@@ -46,7 +46,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[⇧\\\]</td>
+<td>\\\\\\\[⇧\\\\\\\]</td>
 <td>Sprinten</td>
 <td>Spieler bewegt sich schneller in angegebene Richtung.</td>
 <td>
@@ -55,7 +55,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[Strg\\\]</td>
+<td>\\\\\\\[Strg\\\\\\\]</td>
 <td>Schleichen</td>
 <td>Spieler bewegt sich langsam in geduckter Form.</td>
 <td>
@@ -64,7 +64,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[TAB\\\]</td>
+<td>\\\\\\\[TAB\\\\\\\]</td>
 <td>Inventar</td>
 <td>Öffnet das Inventar des Spielers</td>
 <td>
@@ -72,7 +72,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[B\\\]</td>
+<td>\\\\\\\[B\\\\\\\]</td>
 <td>Baumenü</td>
 <td>Öffnet das Baumenü</td>
 <td>
@@ -80,7 +80,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[Links Klick\\\]</td>
+<td>\\\\\\\[Links Klick\\\\\\\]</td>
 <td>Hauen</td>
 <td>Spieler schlägt nach vorne</td>
 <td>
@@ -88,7 +88,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>\\\[E\\\]</td>
+<td>\\\\\\\[E\\\\\\\]</td>
 <td>Interagieren</td>
 <td>
 
@@ -230,7 +230,9 @@ Items sind nützliche Werkzeuge für den Spieler.
 </tr>
 </table>
 
-### Dockmenü:
+**Dockmenü:**
+
+Wird in der Nähe des Docks durch Drücken von \[E\] geöffnet.
 
 ![dockmenu.drawio](uploads/e655348bd598d9d9c6af33d8609f56c8/dockmenu.drawio.png)
 
