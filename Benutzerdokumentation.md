@@ -16,19 +16,19 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <th>Bild</th>
 </tr>
 <tr>
-<td>[W]</td>
+<td>\[W\]</td>
 <td>Nach oben laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>[A]</td>
+<td>\[A\]</td>
 <td>Nach unten laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>[S]</td>
+<td>\[S\]</td>
 <td>Nach links laufen</td>
 <td>-</td>
 <td>
@@ -37,7 +37,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[D]</td>
+<td>\[D\]</td>
 <td>Nach rechts laufen</td>
 <td>-</td>
 <td>
@@ -46,7 +46,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[⇧]</td>
+<td>\[⇧\]</td>
 <td>Sprinten</td>
 <td>Spieler bewegt sich schneller in angegebene Richtung.</td>
 <td>
@@ -55,7 +55,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[Strg]</td>
+<td>\[Strg\]</td>
 <td>Schleichen</td>
 <td>Spieler bewegt sich langsam in geduckter Form.</td>
 <td>
@@ -64,7 +64,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[TAB]</td>
+<td>\[TAB\]</td>
 <td>Inventar</td>
 <td>Öffnet das Inventar des Spielers</td>
 <td>
@@ -72,7 +72,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[B]</td>
+<td>\[B\]</td>
 <td>Baumenü</td>
 <td>Öffnet das Baumenü</td>
 <td>
@@ -80,7 +80,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[Links Klick]</td>
+<td>\[Links Klick\]</td>
 <td>Hauen</td>
 <td>Spieler schlägt nach vorne</td>
 <td>
@@ -88,7 +88,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[E]</td>
+<td>\[E\]</td>
 <td>Interagieren</td>
 <td>
 
@@ -148,23 +148,30 @@ Nicht in Verwendung.
 
 ### Bäume
 
-![image](uploads/27abb6720c8c8facca8cc2db8c56815e/image.png) ![image](uploads/632d4754f0366103fe8120c30bf01330/image.png)
+![image](uploads/27abb6720c8c8facca8cc2db8c56815e/image.png) ![image](uploads/632d4754f0366103fe8120c30bf01330/image.png) Zum Abbau von Holz.
 
-Zum Abbau von Holz.
+| Typ | Hitpoints | Dropmenge |
+|-----|-----------|-----------|
+| ![image](uploads/dc3bc20804ed9b57bd9a370258f8e541/image.png) | 4 | ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png) 3 |
+| ![image](uploads/f73dec6eef15501e56b554118ec9b429/image.png) | 2 | ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png) 1 |
 
 ### Stein
 
-![image](uploads/d15ba1a58d61859705966cf0949b3313/image.png) ![image](uploads/18262b2d68792a1a9b08d087e8346405/image.png) ![image](uploads/22052ddf6192bf4cae981aeefffdaeec/image.png) ![image](uploads/81ae43fc8a689487a5a5c0282c1b19bb/image.png)
+![image](uploads/d15ba1a58d61859705966cf0949b3313/image.png) ![image](uploads/18262b2d68792a1a9b08d087e8346405/image.png) ![image](uploads/22052ddf6192bf4cae981aeefffdaeec/image.png) ![image](uploads/81ae43fc8a689487a5a5c0282c1b19bb/image.png)  Zum Abbau von Stein.
 
-Zum Abbau von Stein.
+| Typ | Hitpoints | Dropmenge |
+|-----|-----------|-----------|
+| ![image](uploads/7d15af3263d274d4f3635de10a9ed6b6/image.png) | 5 | ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png) 4 |
+| ![image](uploads/6cd130806a222fbcbf610347430c06ae/image.png) | 5 | ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png) 3 |
+| ![image](uploads/e17f19cd6d4f51e7e552c5cb696cab36/image.png) | 8 | ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)6 |
 
 ### Erz
 
-![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)
+![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)  Zum Abbau von Eisenerz.
 
-Zum Abbau von Eisenerz.
-
-# 
+| Typ | Hitpoints | Dropmenge |
+|-----|-----------|-----------|
+| ![image](uploads/6c677f01eecc90399d572169dc42f0ea/image.png) | 10 | ![ore_icon](/rsfr10/wild-vinland/-/wikis/uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png) 2 |
 
 ### Dekoration
 
