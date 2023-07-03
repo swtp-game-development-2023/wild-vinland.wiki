@@ -16,19 +16,19 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <th>Bild</th>
 </tr>
 <tr>
-<td>\[W\]</td>
+<td>[W]</td>
 <td>Nach oben laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>\[A\]</td>
+<td>[A]</td>
 <td>Nach unten laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>\[S\]</td>
+<td>[S]</td>
 <td>Nach links laufen</td>
 <td>-</td>
 <td>
