@@ -466,7 +466,7 @@ Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Techni
 | Nummer | Bezeichnung | Beschreibung |
 |--------|-------------|--------------|
 | 1 | Eingabefeld | Hier muss ein Name für den Save eingeben werden, um zu speichern. |
-| 2 | Save Button | Speichert Spielstand unter eingegebenem Namen (im Betriebssystem abhängigen Userverzeichniss) in Windows ist das Users\Benutzername\AppData\LocalLow\SWTP-Team\Wild-Vinland\Saves .<br>Ohne Eingabe ist der Save Button deaktiviert. |
+| 2 | Save Button | Speichert Spielstand unter eingegebenem Namen (im Betriebssystem abhängigen Userverzeichniss) in Windows ist das Users\Benutzername\AppData\LocalLow\SWTP-Team\Wild-Vinland\Saves <br>Ohne Eingabe ist der Save Button deaktiviert. |
 | 3 | Back Button | Zurück zum Pausenmenü. |
 
 # Ingame UI
