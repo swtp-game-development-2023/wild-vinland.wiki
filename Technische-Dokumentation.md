@@ -5,14 +5,14 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 # Assets
 
 - Spielercharakter: https://bdragon1727.itch.io/16x16-pixel-adventures-character
-- Map-Tileset[^1] : https://pixelhole.itch.io/pixelholes-overworld-tileset\\\\\\\\\\\\\\\[ \](https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrYhttps://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY)
+- Map-Tileset[^1] : https://pixelhole.itch.io/pixelholes-overworld-tileset\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\[ \](https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrYhttps://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY)
 - Soundtrack: https://www.youtube.com/watch?v=el0_8O52lf0
 - Hauptemenü-Hintergrund: https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY
 - Ressourcen: https://cheekyinkling.itch.io/shikashis-fantasy-icons-pack
+- Wikingerschiff: https://helianthus-games.itch.io/pixel-art-viking-ship-16-directions
 
 Geplante Verwendung:
 
-- Wikingerschiff: https://helianthus-games.itch.io/pixel-art-viking-ship-16-directions
 - Tierpack: https://electriclemon.itch.io/animal-wildlife-free-pack-retro-rpg-series
 
 # Tilemap-Speicherung Backend
