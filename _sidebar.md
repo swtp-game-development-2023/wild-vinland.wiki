@@ -32,3 +32,4 @@ Tim Schmiedel ([TSdel](https://github.com/TSdel)),<br>Jannis Magdeburg ([19jama9
 </tr>
 </table>
 
+![image](uploads/93e074ef0d0278ac7c6990b4131cf18f/image.png)
