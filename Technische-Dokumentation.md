@@ -5,7 +5,7 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 # Assets
 
 - Spielercharakter: https://bdragon1727.itch.io/16x16-pixel-adventures-character
-- Map-Tileset[^1] : https://pixelhole.itch.io/pixelholes-overworld-tileset\\\[ \](https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrYhttps://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY)
+- Map-Tileset[^1] : https://pixelhole.itch.io/pixelholes-overworld-tileset\\\\\\\\\\\\\\\[ \](https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrYhttps://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY)
 - Soundtrack: https://www.youtube.com/watch?v=el0_8O52lf0
 - Hauptemenü-Hintergrund: https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY
 - Ressourcen: https://cheekyinkling.itch.io/shikashis-fantasy-icons-pack
@@ -125,7 +125,7 @@ Durch die Verwendung dieser .gitlab-ci.yml-Datei und des GitLab-Runners können 
 
 #### Gitlab-Runner
 
-Der GitLab Runner läuft in unserem Projekt lokal auf einem Windows Rechner und verwendet zur Ausführung die Powershell. Der Runner kann in einem beliebigen Verzeichnis, welches nicht das Projektverzeichnis ist, installiert und registriert werden.
+Der GitLab Runner läuft in unserem Projekt lokal auf einem Windows Rechner und verwendet zur Ausführung die Powershell. Der Runner kann in einem beliebigen Verzeichnis, welches nicht das Projektverzeichnis ist, installiert und registriert werden. ([Offizielle Doku zur Installation](https://docs.gitlab.com/runner/install/))
 
 ```bash
 \GitlabRunner> .\gitlab-runner-windows-amd64.exe install
