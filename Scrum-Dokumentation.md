@@ -775,66 +775,90 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
   <tr>
     <td rowspan="4">ohne Kategorie</td>
     <td>WV-93 Gitlab Ci continuous delivery</td>
-    <td>@jmgd52</td>
-    <td></td>
+    <td>@jmgd52 @mbbl33</td>
+    <td>4d 7h</td>
     <td></td>
   </tr>
   <tr>
     <td>WV-98 Icon zum Starten des Spiels</td>
     <td>@mbbl33</td>
-    <td></td>
+    <td>1h</td>
     <td></td>
   </tr>
   <tr>
     <td>WV-100 Ingame-Hintergrundmusik</td>
     <td>@mbbl33</td>
-    <td></td>
+    <td>30m</td>
     <td></td>
   </tr>
   <tr>
     <td>WV-101 minor ui fixes</td>
     <td>@tsdl49</td>
-    <td></td>
+    <td>1h 30m</td>
     <td></td>
   </tr>
   <tr>
-    <td>WV-18 Ich möchte mit Gebäuden interagieren können.</td>
+    <td rowspan="2">WV-18 Ich möchte mit Gebäuden interagieren können.</td>
     <td>WV-97 Ressourcen für Gebäude abziehen</td>
+    <td>@mbbl33</td>
+    <td>30m</td>
     <td></td>
-    <td></td>
+  </tr>
+  <tr>
+    <td>Dock Script von anderen Gebäuden entfernen</td>
+    <td>@mbbl33</td>
+    <td>5m</td>
     <td></td>
   </tr>
   <tr>
     <td>WV-75 Ich möchte zum Sieg des Spiels die Insel mit einem Schiff verlassen</td>
     <td>WV-81 Spieler mit Schiff wegfahren lassen</td>
-    <td></td>
-    <td></td>
+    <td>@mbbl33</td>
+    <td>1d 2h</td>
     <td></td>
   </tr>
   <tr>
-    <td rowspan="3">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
+    <td rowspan="6">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
     <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
-    <td></td>
-    <td></td>
+    <td>@tsdl49</td>
+    <td>1d 1h</td>
     <td></td>
   </tr>
   <tr>
     <td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
+    <td>@tsdl49</td>
+    <td>2h</td>
     <td></td>
+  </tr>
+  <tr>
+    <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
+    <td>@tsdl49</td>
+    <td>-</td>
     <td></td>
+  </tr>
+  <tr>
+    <td>WV-91 Laden Ore Stone Inventar</td>
+    <td>@tsdl49</td>
+    <td>1d 6h</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
+    <td>@tsdl49</td>
+    <td>3d 3h</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-102 LoadMenu Hotfix </td>
+    <td>@tsdl49</td>
+    <td>1h 30m</td>
     <td></td>
   </tr>
   <tr>
     <td>WV-95 Ressourcen Collider</td>
     <td>WV-96 Collider für die verschiedenen Ressourcen anpassen</td>
-    <td></td>
-    <td></td>
+    <td>@mbbl33</td>
+    <td>30m</td>
     <td></td>
   </tr>
   <tr>
