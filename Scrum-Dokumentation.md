@@ -798,7 +798,7 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
     <td></td>
   </tr>
   <tr>
-    <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
+    <td>WV-18 Ich möchte mit Gebäuden interagieren können.</td>
     <td>WV-97 Ressourcen für Gebäude abziehen</td>
     <td></td>
     <td></td>
