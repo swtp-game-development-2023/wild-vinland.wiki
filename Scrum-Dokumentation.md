@@ -775,25 +775,25 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
   <tr>
     <td rowspan="4">ohne Kategorie</td>
     <td>WV-93 Gitlab Ci continuous delivery</td>
-    <td></td>
+    <td>@jmgd52</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>WV-98 Icon zum Starten des Spiels</td>
+    <td>@mbbl33</td>
     <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>WV-100 Ingame-Hintergrundmusik</td>
+    <td>@mbbl33</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>WV-101 minor ui fixes</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
+    <td>@tsdl49</td>
     <td></td>
     <td></td>
   </tr>
