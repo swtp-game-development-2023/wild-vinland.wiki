@@ -786,13 +786,7 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
     <td></td>
   </tr>
   <tr>
-    <td>WV-91 Laden Ore Stone Inventar</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
+    <td>WV-101 minor ui fixes</td>
     <td></td>
     <td></td>
     <td></td>
