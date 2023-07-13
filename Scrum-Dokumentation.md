@@ -751,119 +751,169 @@ Funktionier und Vorhanden.<br>Bug: Beim klicken im Baumenü können Gebäude pla
 # Sprint 6
 
 <table>
-<thead>
-  <tr>
-    <th colspan="5">Sprint 6</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Beginn</td>
-    <td colspan="4">28.06.23</td>
-  </tr>
-  <tr>
-    <td>Ende</td>
-    <td colspan="4">12.07.23</td>
-  </tr>
-  <tr>
-    <td>User-Story</td>
-    <td>Task</td>
-    <td>Bearbeitet von</td>
-    <td>Benötigte Zeit</td>
-    <td>Fazit</td>
-  </tr>
-  <tr>
-    <td rowspan="4">ohne Kategorie</td>
-    <td>WV-93 Gitlab Ci continuous delivery</td>
-    <td>@jmgd52 @mbbl33</td>
-    <td>4d 7h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-98 Icon zum Starten des Spiels</td>
-    <td>@mbbl33</td>
-    <td>1h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-100 Ingame-Hintergrundmusik</td>
-    <td>@mbbl33</td>
-    <td>30m</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-101 minor ui fixes</td>
-    <td>@tsdl49</td>
-    <td>1h 30m</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="2">WV-18 Ich möchte mit Gebäuden interagieren können.</td>
-    <td>WV-97 Ressourcen für Gebäude abziehen</td>
-    <td>@mbbl33</td>
-    <td>30m</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Dock Script von anderen Gebäuden entfernen</td>
-    <td>@mbbl33</td>
-    <td>5m</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-75 Ich möchte zum Sieg des Spiels die Insel mit einem Schiff verlassen</td>
-    <td>WV-81 Spieler mit Schiff wegfahren lassen</td>
-    <td>@mbbl33</td>
-    <td>1d 2h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td rowspan="6">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
-    <td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
-    <td>@tsdl49</td>
-    <td>1d 1h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
-    <td>@tsdl49</td>
-    <td>2h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
-    <td>@tsdl49</td>
-    <td>-</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-91 Laden Ore Stone Inventar</td>
-    <td>@tsdl49</td>
-    <td>1d 6h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
-    <td>@tsdl49</td>
-    <td>3d 3h</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-102 LoadMenu Hotfix </td>
-    <td>@tsdl49</td>
-    <td>1h 30m</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>WV-95 Ressourcen Collider</td>
-    <td>WV-96 Collider für die verschiedenen Ressourcen anpassen</td>
-    <td>@mbbl33</td>
-    <td>30m</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Sprint-Review und -Retrospektive</td>
-    <td colspan="4"></td>
-  </tr>
-</tbody>
+<tr>
+<th colspan="5">Sprint 6</th>
+</tr>
+<tr>
+<td>Beginn</td>
+<td colspan="4">28.06.23</td>
+</tr>
+<tr>
+<td>Ende</td>
+<td colspan="4">12.07.23</td>
+</tr>
+<tr>
+<td>User-Story</td>
+<td>Task</td>
+<td>Bearbeitet von</td>
+<td>Benötigte Zeit</td>
+<td>Fazit</td>
+</tr>
+<tr>
+<td rowspan="4">ohne Kategorie</td>
+<td>WV-93 Gitlab Ci continuous delivery</td>
+<td>
+
+@jmgd52 @mbbl33
+</td>
+<td>4d 7h</td>
+<td>
+
+Funktioniert, der lokale Runner von @mbbl33 oder @jmgd52 muss gestartet sein. Umsetztung in der technischen Doku beschrieben.
+</td>
+</tr>
+<tr>
+<td>WV-98 Icon zum Starten des Spiels</td>
+<td>
+
+@mbbl33
+</td>
+<td>1h</td>
+<td>Icon ist vorhanden. Zusätzlich wurden Startscreens und eine Maus hinzugefügt. Die Maus ist in WebGL sehr groß.</td>
+</tr>
+<tr>
+<td>WV-100 Ingame-Hintergrundmusik</td>
+<td>
+
+@mbbl33
+</td>
+<td>30m</td>
+<td>Vorhanden</td>
+</tr>
+<tr>
+<td>WV-101 minor ui fixes</td>
+<td>
+
+@tsdl49
+</td>
+<td>1h 30m</td>
+<td>UI u.a. schließt sich wenn das Schiff los fährt.</td>
+</tr>
+<tr>
+<td rowspan="2">WV-18 Ich möchte mit Gebäuden interagieren können.</td>
+<td>WV-97 Ressourcen für Gebäude abziehen</td>
+<td>
+
+@mbbl33
+</td>
+<td>30m</td>
+<td>Vorhanden und Preise in der Nutzerdoku dokumentiert.</td>
+</tr>
+<tr>
+<td>Dock Script von anderen Gebäuden entfernen</td>
+<td>
+
+@mbbl33
+</td>
+<td>5m</td>
+<td>Gelöst. Beim Copy-pasten war das Gebäudescript vom Dock mit Kopiert worden, sodass andere Gebäude dies auch hatten.</td>
+</tr>
+<tr>
+<td>WV-75 Ich möchte zum Sieg des Spiels die Insel mit einem Schiff verlassen</td>
+<td>WV-81 Spieler mit Schiff wegfahren lassen</td>
+<td>
+
+@mbbl33
+</td>
+<td>1d 2h</td>
+<td>
+
+Vorhanden. "Quick and Dirty"
+
+Noch Opimierungsbedarf, da noch nicht mit geschlossenen Seen umgegangen wird und das Pathfinding noch nicht optimal ist.
+</td>
+</tr>
+<tr>
+<td rowspan="6">WV-83 Ich als User möchte in der Lage sein mein Spiel zu speichern und zu laden.</td>
+<td>WV-71 Bug: Stacked Tiles werden nicht richtig geladen</td>
+<td>
+
+@tsdl49
+</td>
+<td>1d 1h</td>
+<td>Gelöst durch rewrite.</td>
+</tr>
+<tr>
+<td>WV-72 Bug: Speicherdateien werden beim Neustart von Unity nicht gefunden</td>
+<td>
+
+@tsdl49
+</td>
+<td>2h</td>
+<td>Gelöst durch angabe eines konsistenten Pfads</td>
+</tr>
+<tr>
+<td>WV-90 Bug: Absturz bei Eingabe im Speichermenü</td>
+<td>
+
+@tsdl49
+</td>
+<td>-</td>
+<td>
+
+Konnte nicht reproduziert werden.<br>Vermutung: die Quick-Load and - Save Tasten wurden nicht gesperrt.
+</td>
+</tr>
+<tr>
+<td>WV-91 Laden Ore Stone Inventar</td>
+<td>
+
+@tsdl49
+</td>
+<td>1d 6h</td>
+<td>Vorhanden.</td>
+</tr>
+<tr>
+<td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
+<td>
+
+@tsdl49
+</td>
+<td>3d 3h</td>
+<td>Vorhanden.</td>
+</tr>
+<tr>
+<td>WV-102 LoadMenu Hotfix</td>
+<td>
+
+@tsdl49
+</td>
+<td>1h 30m</td>
+<td>Gelöst. Lademenü aktuallisiert jetzt korrekt.</td>
+</tr>
+<tr>
+<td>WV-95 Ressourcen Collider</td>
+<td>WV-96 Collider für die verschiedenen Ressourcen anpassen</td>
+<td>
+
+@mbbl33
+</td>
+<td>30m</td>
+<td>Vorhanden.</td>
+</tr>
+<tr>
+<td>Sprint-Review und -Retrospektive</td>
+<td colspan="4">Zum Abschluss alle Tickets gelöst und ein solides gesamt Ergebenis erbracht, welches sich zeigen kann.</td>
+</tr>
 </table>
+
