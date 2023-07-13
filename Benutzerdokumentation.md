@@ -16,7 +16,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <th>Bild</th>
 </tr>
 <tr>
-<td>\[W\]</td>
+<td>\\\[W\\\]</td>
 <td>Nach oben laufen</td>
 <td>-</td>
 <td>-</td>
