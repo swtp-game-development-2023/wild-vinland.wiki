@@ -871,7 +871,7 @@ Noch Opimierungsbedarf, da noch nicht mit geschlossenen Seen umgegangen wird und
 <td>-</td>
 <td>
 
-Konnte nicht reproduziert werden.<br>Vermutung: die Quick-Load and - Save Tasten wurden nicht gesperrt.
+Konnte nicht reproduziert werden.<br>Vermutung: die Quick-Load and - Save Tasten wurden im Menü nicht gesperrt.
 </td>
 </tr>
 <tr>
