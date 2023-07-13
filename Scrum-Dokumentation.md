@@ -440,7 +440,7 @@ Collider zum Wasser und kann aus der Spielwelt ausbrechen.
 </tr>
 </table>
 
-**Festzuhaltende Kenntnis:** Mit `AssetDatabase.LoadAssetAtPath<TileBase>(tilePath + "tileName.asset")` ist es möglich ein Tile zuladen und anschließend auf einer Map mit `.SetTile(vector, tileName)` zu platzieren (wichtig für Gebäudeplatzierung).
+**Festzuhaltende Kenntnis:** Mit `AssetDatabase.LoadAssetAtPath<TileBase>(tilePath + "tileName.asset")` ist es möglich ein Tile zuladen und anschließend auf einer Map mit `.SetTile(vector, tileName)` zu platzieren (vielleicht wichtig für Gebäudeplatzierung).
 
 # Sprint 4
 
