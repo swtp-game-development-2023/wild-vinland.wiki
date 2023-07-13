@@ -913,7 +913,7 @@ Konnte nicht reproduziert werden.<br>Vermutung: die Quick-Load and - Save Tasten
 </tr>
 <tr>
 <td>Sprint-Review und -Retrospektive</td>
-<td colspan="4">Zum Abschluss alle Tickets gelöst und ein solides gesamt Ergebenis erbracht, welches sich zeigen kann.</td>
+<td colspan="4">Zum Abschluss alle Tickets gelöst und ein solides Gesamtergebenis erbracht, welches sich zeigen kann.</td>
 </tr>
 </table>
 
