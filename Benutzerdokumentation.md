@@ -16,19 +16,19 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <th>Bild</th>
 </tr>
 <tr>
-<td>[W]</td>
+<td>\[W\]</td>
 <td>Nach oben laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>[A]</td>
+<td>\[A\]</td>
 <td>Nach unten laufen</td>
 <td>-</td>
 <td>-</td>
 </tr>
 <tr>
-<td>[S]</td>
+<td>\[S\]</td>
 <td>Nach links laufen</td>
 <td>-</td>
 <td>
@@ -37,7 +37,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[D]</td>
+<td>\[D\]</td>
 <td>Nach rechts laufen</td>
 <td>-</td>
 <td>
@@ -46,7 +46,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[⇧]</td>
+<td>\[⇧\]</td>
 <td>Sprinten</td>
 <td>Spieler bewegt sich schneller in angegebene Richtung.</td>
 <td>
@@ -55,7 +55,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[Strg]</td>
+<td>\[Strg\]</td>
 <td>Schleichen</td>
 <td>Spieler bewegt sich langsam in geduckter Form.</td>
 <td>
@@ -64,7 +64,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[TAB]</td>
+<td>\[TAB\]</td>
 <td>Inventar</td>
 <td>Öffnet das Inventar des Spielers</td>
 <td>
@@ -72,7 +72,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[B]</td>
+<td>\[B\]</td>
 <td>Baumenü</td>
 <td>Öffnet das Baumenü</td>
 <td>
@@ -80,7 +80,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[Links Klick]</td>
+<td>\[Links Klick\]</td>
 <td>Hauen</td>
 <td>Spieler schlägt nach vorne</td>
 <td>
@@ -88,7 +88,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 </td>
 </tr>
 <tr>
-<td>[E]</td>
+<td>\[E\]</td>
 <td>Interagieren</td>
 <td>
 
@@ -106,9 +106,9 @@ mit z.B. Dock
 
 | Taste | Titel | Beschreibung |
 |-------|-------|--------------|
-| [K] | Schnellspeichern | Speichert im Schnellspeicherstand (im Betriebssystem abhängigen Userverzeichniss) |
-| [L] | Schnellladen | lädt den Schnellspeicherstand |
-| [Esc] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmen%C3%BC). |
+| \[K\] | Schnellspeichern | Speichert im Schnellspeicherstand (im Betriebssystem abhängigen Userverzeichniss) |
+| \[L\] | Schnellladen | lädt den Schnellspeicherstand |
+| \[Esc\] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmen%C3%BC). |
 
 # Welt
 
@@ -157,7 +157,7 @@ Nicht in Verwendung.
 
 ### Stein
 
-![image](uploads/d15ba1a58d61859705966cf0949b3313/image.png) ![image](uploads/18262b2d68792a1a9b08d087e8346405/image.png) ![image](uploads/22052ddf6192bf4cae981aeefffdaeec/image.png) ![image](uploads/81ae43fc8a689487a5a5c0282c1b19bb/image.png)  Zum Abbau von Stein.
+![image](uploads/d15ba1a58d61859705966cf0949b3313/image.png) ![image](uploads/18262b2d68792a1a9b08d087e8346405/image.png) ![image](uploads/22052ddf6192bf4cae981aeefffdaeec/image.png) ![image](uploads/81ae43fc8a689487a5a5c0282c1b19bb/image.png) Zum Abbau von Stein.
 
 | Typ | Hitpoints | Dropmenge |
 |-----|-----------|-----------|
@@ -167,7 +167,7 @@ Nicht in Verwendung.
 
 ### Erz
 
-![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png)  Zum Abbau von Eisenerz.
+![image](uploads/f9ee531ec851d6d44fa03b97e6d41660/image.png) Zum Abbau von Eisenerz.
 
 | Typ | Hitpoints | Dropmenge |
 |-----|-----------|-----------|
@@ -241,13 +241,16 @@ Items sind nützliche Werkzeuge für den Spieler.
 
 Wird in der Nähe des Docks durch Drücken von \[E\] geöffnet.
 
-![dockmenu.drawio](uploads/e655348bd598d9d9c6af33d8609f56c8/dockmenu.drawio.png)
+![dock_menu.drawio](uploads/e29b46f2a2eba0cd1afd3e6ea41f076e/dock_menu.drawio.png)
 
 | Nummer | Beschreibung |
 |--------|--------------|
 | 1 | Button zum Bau des Schiffs |
-| 2 | Ablegen des Schiffes zur Erreichung des Siegs |
+| 2 | Ablegen des Schiffes zur Erreichung des Siegs. Wird nach Bau des Schiffs freigeschaltet. |
 |  | Sonstige Buttons sind Dummys, die für einen zukünftigen etappenweisen Bau des Schiffs vorgesehen sind. |
+
+**Dock mit fertigem Schiff:**\
+![image](uploads/9c20920ca90c9c3b5433d52c5e436866/image.png)
 
 ## Windmühle - Windmill
 
@@ -466,7 +469,7 @@ Siehe auch [Map-Generator](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Techni
 | Nummer | Bezeichnung | Beschreibung |
 |--------|-------------|--------------|
 | 1 | Eingabefeld | Hier muss ein Name für den Save eingeben werden, um zu speichern. |
-| 2 | Save Button | Speichert Spielstand unter eingegebenem Namen (im Betriebssystem abhängigen Userverzeichniss) in Windows ist das Users\Benutzername\AppData\LocalLow\SWTP-Team\Wild-Vinland\Saves <br>Ohne Eingabe ist der Save Button deaktiviert. |
+| 2 | Save Button | Speichert Spielstand unter eingegebenem Namen (im Betriebssystem abhängigen Userverzeichniss) in Windows ist das Users\\Benutzername\\AppData\\LocalLow\\SWTP-Team\\Wild-Vinland\\Saves <br>Ohne Eingabe ist der Save Button deaktiviert. |
 | 3 | Back Button | Zurück zum Pausenmenü. |
 
 # Ingame UI
