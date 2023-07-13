@@ -5,7 +5,9 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 # Assets
 
 - Spielercharakter: https://bdragon1727.itch.io/16x16-pixel-adventures-character
-- Map-Tileset[^1] : https://pixelhole.itch.io/pixelholes-overworld-tileset\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\[ \](https://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrYhttps://aminoapps.com/c/desenvolvedores_indie/page/blog/pixel-art-daora-q-eu-fiz/pXZN_pZ7hQuq51bMnvYr7qDEbR3v3QZKxrY\[)\](https://www.youtube.com/watch?v=el0_8O52lf0https://www.youtube.com/watch?v=el0_8O52lf0)
+- Map-Tileset[^1] :
+
+  https://pixelhole.itch.io/pixelholes-overworld-tileset
 - Soundtrack:
   * https://www.youtube.com/watch?v=el0_8O52lf0
   * https://www.youtube.com/watch?v=r2QaUK5oRrM
@@ -19,14 +21,7 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 
 ## Verwendete Pakete
 
-Pathfinding:[  https://arongranberg.com/astar/](https://arongranberg.com/astar/)
-
-# Tilemap-Speicherung Backend
-
-- Tilemap Loader aufgebaut auf Tutorials und Code von:
-- Vinark117 https://github.com/Vinark117/Tutorials/tree/main/LevelEditor/Assets
-- Tarodev https://www.youtube.com/watch?v=TeEWLC-QKjw
-- Unity Doc https://docs.unity3d.com/Packages/com.unity.2d.tilemap@1.0/api/UnityEditor.Tilemaps.CreateTileFromPaletteAttribute.html
+Pathfinding:[ https://arongranberg.com/astar/](https://arongranberg.com/astar/)
 
 # Map-Generator
 
@@ -75,7 +70,7 @@ Dies sind die drei wichtigsten Scripte für die Pipeline:
 
 ### BuildScript.cs
 
-Das C#-Script ermöglicht es uns das Unity-Projekt über die Kommandozeile zu bauen. Es besitzt jeweils für WebGL, Windows, Linux, Mac Funktionen zum bauen und kann wie im nachfolgenden Beispiel verwendet werden:
+Das C#-Script ermöglicht es uns, das Unity-Projekt über die Kommandozeile zu bauen. Es besitzt jeweils für WebGL, Windows, Linux, Mac Funktionen zum Bauen und kann wie im nachfolgenden Beispiel verwendet werden:
 
 ![buildscriptHeadless](uploads/b3ccfaa9b68dd93c8ad94f02bdea41b5/buildscriptHeadless.png)
 
@@ -87,7 +82,7 @@ Das BuildScript befindet sich im `../wild-vinland/Assets/Scripts/Editor/` Ordner
 
 ### deployPowershell.ps1
 
-Das Powershell-Script wird mit einem Parameter aufgerufen welcher das zu Buildende Betriebssystem enthalten muss und wird wie folgt verwendet:
+Das Powershell-Script wird mit einem Parameter aufgerufen, welcher das zu Buildende Betriebssystem enthalten muss und wird wie folgt verwendet:
 
 ![powershellScriptBuildExample](uploads/66a49c38d66ee4acf5a89c44a7eddb2d/powershellScriptBuildExample.png)
 
@@ -109,7 +104,7 @@ Das Hinzufügen des RequestHandlers ermöglicht es dem Server, den Header der HT
 
 Indem das Skript die GZIP-Codierung identifiziert und die entsprechenden Headerinformationen setzt, stellt es sicher, dass die Unity-Dateien korrekt vom Server geöffnet und an den Client gesendet werden. Dies ermöglicht eine reibungslose Bereitstellung und Ausführung der Unity-Anwendung im Webbrowser.
 
-Um den Webserver zu starten wurde via WSL eine `bash` aufgerufen und folgender Befehl eingegeben:
+Um den Webserver zu starten, wurde via WSL eine `bash` aufgerufen und folgender Befehl eingegeben:
 
 ![startWebserver](uploads/8fbd68864c1b4eb5b90670c88c7c793a/startWebserver.png)
 
