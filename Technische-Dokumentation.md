@@ -22,6 +22,7 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 ## Verwendete Pakete
 
 Pathfinding:[ https://arongranberg.com/astar/](https://arongranberg.com/astar/)
+
 Json Serialisierung: [ https://docs.unity3d.com/2020.3/Documentation/ScriptReference/JsonUtility.html)
 
 # Speicher & Ladesystem
