@@ -1,7 +1,5 @@
 Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. Hier finden Sie eine Schritt-für-Schritt-Anleitung für jedes Feature unserer App aus Sicht des Nutzers.
 
-[[_TOC_]]
-
 # Steuerung
 
 ## Spielersteuerung
