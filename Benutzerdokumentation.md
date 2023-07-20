@@ -49,7 +49,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <td>Spieler bewegt sich schneller in angegebene Richtung.</td>
 <td>
 
-![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png){width="50"}
+![](uploads/0ea27b822fc913c7c4c2752b2a15376c/image.png)
 </td>
 </tr>
 <tr>
@@ -221,8 +221,8 @@ Items sind nützliche Werkzeuge für den Spieler.
 <td>
 
 * 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/3110b202-6124-4658-985e-16ea205a45df)
-* 3 ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
-* 3 ![ore_icon](/rsfr10/wild-vinland/-/wikis/uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
+* 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/0e0a797c-4115-4469-a44f-5fc9e0ecc244)
+* 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/d15b0079-abd2-486d-8186-ff5ca5d13ddf)
 </td>
 <td>
 
@@ -286,8 +286,8 @@ Wird in der Nähe des Docks durch Drücken von \[E\] geöffnet.
 <div>2</div></td>
 <td>
 
-* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
-* 5 ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
+* 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/174b3dff-6954-4107-b028-40d0b67b02b7)
+* 5 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/0e0a797c-4115-4469-a44f-5fc9e0ecc244)
 </td>
 <td>
 
@@ -329,7 +329,7 @@ Wird in der Nähe des Docks durch Drücken von \[E\] geöffnet.
 
 <div>
 
-* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+* 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/174b3dff-6954-4107-b028-40d0b67b02b7)
 
 </div></td>
 <td>
@@ -392,8 +392,8 @@ Wird in der Nähe des Docks durch Drücken von \[E\] geöffnet.
 <div>1</div></td>
 <td>
 
-* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
-* 5 ![ore_icon](/rsfr10/wild-vinland/-/wikis/uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
+* 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/174b3dff-6954-4107-b028-40d0b67b02b7)
+* 5 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/00159c0f-4632-4d6b-ad4b-fe041cb2a6d3)
 </td>
 <td>
 
@@ -488,7 +488,7 @@ Der Spieler hat ein Inventar mit 20 Slots, in diesen Slots kann bis zu 10-mal di
 
 Wenn genügend Ressourcen im Inventar vorhanden sind, wird der entsprechende Gebäude-Button aktiviert. Das Gebäude kann nun nach seinen Bauregeln per Drag-and-drop platziert werden. Rechtsklick lässt den Vorgang abbrechen.
 
-![baumen%C3%BC.drawio](uploads/2876ece36217c612481b6f967f729bc4/baumen%C3%BC.drawio.png)
+![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/95013727-a1d8-439a-8944-3854749b3e6a)
 
 | Nummer | Beschreibung |
 |--------|--------------|
