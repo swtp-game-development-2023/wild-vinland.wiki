@@ -25,7 +25,7 @@ Pathfinding:[ https://arongranberg.com/astar/](https://arongranberg.com/astar/)
 
 # Speicher & Ladesystem
 
-Unser Speicher und Ladesystem wandelt im speichern schritt alle GameObjekte, Tiles und zusätzliche Spielstand relevanten Werte in simplen für die Json Utility serialisierbare Werte innerhalb der SaveGame Class und schreibt diese als Json File in den persistentDataPath des Nutzers (OS abhänig).
+Unser Speicher und Ladesystem wandelt im speichern Schritt alle GameObjekte(unterschieden anhand ihrer zugewiesenen Sprite), Tiles und zusätzliche Spielstand relevanten Werte in simplen für die Json Utility serialisierbare Werte (Die zu serialisierbaren Daten sind weitestgehend primitive Datentypen mit Ausnahme von einfachen Listen) innerhalb der SaveGame Class und schreibt diese als Json File in den persistentDataPath des Nutzers (OS abhänig).
 
 Beim Laden wird die Json File mit der JsonUtiltiy ausgelesen und mittels switch case und Enums unterschieden welches Gameobjekt oder Tile wo erstellt werden muss und wie diese eingestellt werden müssen.
 
