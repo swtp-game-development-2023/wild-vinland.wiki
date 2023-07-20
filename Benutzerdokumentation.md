@@ -4,7 +4,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 ## Spielersteuerung
 
-![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png)Der Spielcharakter wippt im Idle fröhlich auf und ab.
+![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png) Der Spielcharakter wippt im Idle fröhlich auf und ab.
 
 <table>
 <tr>
@@ -185,7 +185,7 @@ Ressourcen, können beim Abbauen von [Farmables ](https://git.thm.de/rsfr10/wild
 
 ### Holz
 
-![wood_icon](uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png) Wird von Bäumen zurückgelassen, wenn diese abgebaut werden.
+![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/a77cbe67-5a91-49d3-9745-aff56076a80f) Wird von Bäumen zurückgelassen, wenn diese abgebaut werden.
 
 ### Stein
 
@@ -220,7 +220,7 @@ Items sind nützliche Werkzeuge für den Spieler.
 <td>2</td>
 <td>
 
-* 3 ![wood_icon](/rsfr10/wild-vinland/-/wikis/uploads/d370170ef24a5455550e4502e4894a8f/wood_icon.png)
+* 3 ![image](https://github.com/swtp-game-development-2023/wild-vinland/assets/107433517/3110b202-6124-4658-985e-16ea205a45df)
 * 3 ![stone_icon](/rsfr10/wild-vinland/-/wikis/uploads/5da24c445d2bd2031824e7f0466746b2/stone_icon.png)
 * 3 ![ore_icon](/rsfr10/wild-vinland/-/wikis/uploads/c29f709634d5fdc986ac982a00c04abb/ore_icon.png)
 </td>
