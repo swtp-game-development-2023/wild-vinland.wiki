@@ -4,7 +4,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 ## Spielersteuerung
 
-![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png){width="50"} Der Spielcharakter wippt im Idle fröhlich auf und ab.
+![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png)Der Spielcharakter wippt im Idle fröhlich auf und ab.
 
 <table>
 <tr>
@@ -31,7 +31,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <td>-</td>
 <td>
 
-![](uploads/1ba217a3fbca863d1b75143e2f068275/image.png){width="50"}
+![](uploads/1ba217a3fbca863d1b75143e2f068275/image.png)
 </td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <td>-</td>
 <td>
 
-![](uploads/aec77be4281f757fd307ebb071bfd620/image.png){width="50"}
+![](uploads/aec77be4281f757fd307ebb071bfd620/image.png)
 </td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 <td>Spieler bewegt sich langsam in geduckter Form.</td>
 <td>
 
-![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png){width="50"}
+![](uploads/bff9379f7a541942a2fc0f521c7d57a4/image.png)
 </td>
 </tr>
 <tr>
@@ -104,9 +104,9 @@ mit z.B. Dock
 
 | Taste | Titel | Beschreibung |
 |-------|-------|--------------|
-| \[K\] | Schnellspeichern | Speichert im Schnellspeicherstand (im Betriebssystem abhängigen Userverzeichniss) |
-| \[L\] | Schnellladen | lädt den Schnellspeicherstand |
-| \[Esc\] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmen%C3%BC). |
+| [K] | Schnellspeichern | Speichert im Schnellspeicherstand (im Betriebssystem abhängigen Userverzeichniss) |
+| [L] | Schnellladen | lädt den Schnellspeicherstand |
+| [Esc] | Pausenmenü | öffnet bzw. schließt das [Pausenmenü](https://git.thm.de/rsfr10/wild-vinland/-/wikis/Benutzerdokumentation#pausenmen%C3%BC). |
 
 # Welt
 
