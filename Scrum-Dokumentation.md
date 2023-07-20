@@ -881,7 +881,7 @@ Konnte nicht reproduziert werden.<br>Vermutung: die Quick-Load and - Save Tasten
 @tsdl49
 </td>
 <td>1d 6h</td>
-<td>Vorhanden.</td>
+<td>Ist jetzt möglich, Speicher Ladesystem überarbeitet</td>
 </tr>
 <tr>
 <td>WV-94 Laden speichern und clearen von Farmables und Gebäuden</td>
@@ -890,7 +890,7 @@ Konnte nicht reproduziert werden.<br>Vermutung: die Quick-Load and - Save Tasten
 @tsdl49
 </td>
 <td>3d 3h</td>
-<td>Vorhanden.</td>
+<td>Ist jetzt möglich, Speicher Ladesystem überarbeitet</td>
 </tr>
 <tr>
 <td>WV-102 LoadMenu Hotfix</td>
