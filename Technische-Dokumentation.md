@@ -22,6 +22,13 @@ Willkommen auf der Wiki-Seite für die technische Dokumentation unseres Projekts
 ## Verwendete Pakete
 
 Pathfinding:[ https://arongranberg.com/astar/](https://arongranberg.com/astar/)
+Json Serialisierung: [ https://docs.unity3d.com/2020.3/Documentation/ScriptReference/JsonUtility.html)
+
+# Speicher & Ladesystem
+
+Unser Speicher und Ladesystem wandelt im speichern schritt alle GameObjekte, Tiles und zusätzliche Spielstand relevanten Werte in simplen für die Json Utility serialisierbare Werte innerhalb der SaveGame Class und schreibt diese als Json File in den persistentDataPath des Nutzers (OS abhänig).
+
+Beim Laden wird die Json File mit der JsonUtiltiy ausgelesen und mittels switch case und Enums unterschieden welches Gameobjekt oder Tile wo erstellt werden muss und wie diese eingestellt werden müssen.
 
 # Map-Generator
 
