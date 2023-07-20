@@ -4,7 +4,9 @@ Willkommen auf der Wiki-Seite für die Benutzerdokumentation unseres Projekts. H
 
 ## Spielersteuerung
 
-![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png) Der Spielcharakter wippt im Idle fröhlich auf und ab.
+![](uploads/51dc3bb82742062b62e0c96c13f22a2c/image.png) 
+
+Der Spielcharakter wippt im Idle fröhlich auf und ab.
 
 <table>
 <tr>
